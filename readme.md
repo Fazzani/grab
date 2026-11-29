@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1358&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=63.77%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=63.70%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -1302,7 +1302,7 @@
 |<img src="https://iptv-epg.org/images/I0WhB8umEJgVtUWCveOAqS1m1yFg4DKwALVB09aGlVZWrRnKnMG9cQ-uyQNqHmBJ_er71-ox1EVojLrw6DHUqz_SgfTN5w0la6IPTWzcyg" width="100" height="50">|ETBSat.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160203/canal-ouah/CHN43FB/TELEKREOL_myCANAL_640x480?=.png" width="100" height="50">|TeleKreol.frdrom|frdrom||
 |<img src="https://media.umbraco.io/trace-backoffice/opupyuil/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-vanilla-indian-ocean_1200x800_v1.jpg" width="100" height="50">|TraceVanilla.frdrom|frdrom||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160024/canal-ouah/CHN43FB/cinefestival_CHN43FN-SV3n?=.png" width="100" height="50">|CinePlusClub.frdrom|frdrom||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160024/canal-ouah/CHN43FB/cinefestival_CHN43FN-SV3n?=.png" width="100" height="50">|~~CinePlusClub.frdrom~~|frdrom||
 |<img src="https://media0106.elcinema.com/tvguide/1340_1.png" width="100" height="50">|~~MBCIraqEn.iq~~|iq||
 |<img src="https://media0106.elcinema.com/tvguide/1340_1.png" width="100" height="50">|~~MBCIraq.iq~~|iq||
 |<img src="https://media0106.elcinema.com/tvguide/1299_1.png" width="100" height="50">|~~AlRoyaTV.jo~~|jo||
