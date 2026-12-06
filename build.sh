@@ -18,6 +18,7 @@ function build {
 }
 
 function merge {
+    sudo apt-get update -qq || return $?
     sudo apt-get install -yqq --no-install-recommends \
        xmltv-util \
        dos2unix \
