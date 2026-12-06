@@ -6,6 +6,10 @@ on:
         description: 'Log level'
         required: true
         default: 'warning'
+      open_epg_preview:
+        description: 'Validate the Arabic Open-EPG import without publishing the guide'
+        type: boolean
+        default: false
   schedule:
     - cron:  '0 3 * * *'
 
@@ -33,6 +37,8 @@ jobs:
     - name: Download & merge xmltv files
       env:
         EPG_URLS: ${{ secrets.EPG_URLS }}
+        OPEN_EPG_PREVIEW: ${{ inputs.open_epg_preview == true }}
+        OPEN_EPG_ENABLED: ${{ vars.OPEN_EPG_ENABLED == 'true' }}
       run: |
         chmod +x ./build.sh
         export EPG_TMP_DIR="$(mktemp -d)"
@@ -44,8 +50,20 @@ jobs:
         [[ ${#epg_urls[@]} -gt 0 ]] || { echo "EPG_URLS is empty" >&2; exit 1; }
         ./build.sh --download "${epg_urls[@]}"
 
+        if [[ "$OPEN_EPG_PREVIEW" == true || "$OPEN_EPG_ENABLED" == true ]]; then
+          open_epg_url='https://www.open-epg.com/files/saudiarabia.xml.gz'
+          open_epg_dir="$EPG_TMP_DIR/open-epg"
+          if EPG_TMP_DIR="$open_epg_dir" ./build.sh --download "$open_epg_url"; then
+            open_epg_xml="$open_epg_dir/$(hash "$open_epg_url").xml"
+          elif [[ "$OPEN_EPG_PREVIEW" == true ]]; then
+            exit 1
+          else
+            echo '::warning::Open-EPG download failed. Using the other guides.' >&2
+          fi
+        fi
+
         echo -e "--------------- merging xmltv files\n"
-        ./build.sh --merge
+        OPEN_EPG_XML="${open_epg_xml:-}" OPEN_EPG_REQUIRED="$OPEN_EPG_PREVIEW" ./build.sh --merge
         bash tests/test_xmltv_integration.sh
 
     - name: Update md files
@@ -63,6 +81,7 @@ jobs:
         chmod +x ./scripts/missed_channels.sh && ./scripts/missed_channels.sh
   
     - name: Commit & Push changes
+      if: ${{ inputs.open_epg_preview != true }}
       uses: actions-js/push@master
       with:
         github_token: ${{ secrets.API_TOKEN }}

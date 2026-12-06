@@ -128,6 +128,17 @@ bash "$repo/docker/merge.sh" "$EPG_TMP_DIR"
 cmp "$TEST_XML" merge.xml
 gzip -cd merge.xml.gz | cmp - merge.xml
 
+printf '<tv><channel' > "$work/open-epg.xml"
+OPEN_EPG_XML="$work/open-epg.xml" OPEN_EPG_REQUIRED=false bash "$repo/docker/merge.sh" "$EPG_TMP_DIR" > "$work/open-epg.log" 2>&1
+grep -q 'Open-EPG could not be merged' "$work/open-epg.log"
+cmp "$TEST_XML" merge.xml
+gzip -cd merge.xml.gz | cmp - merge.xml
+if OPEN_EPG_XML="$work/open-epg.xml" OPEN_EPG_REQUIRED=true bash "$repo/docker/merge.sh" "$EPG_TMP_DIR"; then
+  echo 'Open-EPG preview accepted an invalid feed' >&2
+  exit 1
+fi
+cmp "$TEST_XML" merge.xml
+
 TEST_EMPTY_MERGE=1
 export TEST_EMPTY_MERGE
 if bash "$repo/docker/merge.sh" "$EPG_TMP_DIR"; then

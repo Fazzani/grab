@@ -22,6 +22,19 @@ temp_merge=$(mktemp ./merge.xml.XXXXXX)
 trap 'rm -f "$temp_merge"' EXIT
 tv_cat --utf8 "${inputs[@]}" | tv_grep --on-after now > "$temp_merge"
 [[ -s "$temp_merge" ]] || { echo >&2 "Merged XML is empty."; exit 1; }
+if [[ -n ${OPEN_EPG_XML:-} ]]; then
+    open_epg_merge="${temp_merge}.open-epg"
+    trap 'rm -f "$temp_merge" "$open_epg_merge"' EXIT
+    if cp "$temp_merge" "$open_epg_merge" &&
+        python3 "$repo_dir/scripts/open_epg.py" "$open_epg_merge" "$OPEN_EPG_XML" &&
+        python3 "$repo_dir/scripts/validate_xmltv.py" "$open_epg_merge" --require-programme; then
+        mv "$open_epg_merge" "$temp_merge"
+    elif [[ ${OPEN_EPG_REQUIRED:-true} == true ]]; then
+        exit 1
+    else
+        echo '::warning::Open-EPG could not be merged. Using the other guides.' >&2
+    fi
+fi
 python3 "$repo_dir/scripts/validate_xmltv.py" "$temp_merge" --require-programme
 mv "$temp_merge" ./merge.xml
 

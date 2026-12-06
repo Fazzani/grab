@@ -17,6 +17,12 @@ data: str = '''
 - [EPG (gz archive)](https://github.com/Fazzani/grab/blob/master/merge.xml.gz?raw=true)
 - [EPG (zip archive)](https://github.com/Fazzani/grab/blob/master/merge.zip?raw=true)
 
+## Preview Open-EPG
+
+Run the `grab` workflow manually with `open_epg_preview` enabled to test the import without publishing. Grab imports all Arabic schedules with current or upcoming programmes from the Open-EPG Saudi feed. MBC 1–4, Dubai TV and CBC Drama keep their playlist IDs. Other schedules use their Open-EPG IDs. A channel with current or upcoming programmes under the same ID keeps its existing schedule.
+
+Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the source in regular runs. If the feed is unavailable or contains no usable Arabic programmes, regular runs continue with the other guides.
+
 ## Channels list
 
 - [Missed channels list](out/missed_channels.md)
