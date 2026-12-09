@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1365&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=74.07%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=74.36%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -30,14 +30,14 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1132_1.png" width="100" height="50">|MBC MAX|||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|MBC MASR 2|||
 |<img src="https://media0110.elcinema.com/tvguide/1314_1.png" width="100" height="50">|Jordan TV|||
-|<img src="https://media0110.elcinema.com/tvguide/1188_1.png" width="100" height="50">|~~Sharjah TV~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1188_1.png" width="100" height="50">|Sharjah TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1290_1.png" width="100" height="50">|DMC|||
 |<img src="https://media0110.elcinema.com/tvguide/1292_1.png" width="100" height="50">|DMC DRAMA|||
 |<img src="https://media0110.elcinema.com/tvguide/1349_1.png" width="100" height="50">|Iraqia TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1298_1.png" width="100" height="50">|Amman|||
 |<img src="https://media0110.elcinema.com/tvguide/1383_1.png" width="100" height="50">|WTV|||
 |<img src="https://media0110.elcinema.com/tvguide/1398_1.png" width="100" height="50">|Althania|||
-|<img src="https://media0110.elcinema.com/tvguide/1301_1.png" width="100" height="50">|~~Alsumaria~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1301_1.png" width="100" height="50">|Alsumaria|||
 |<img src="https://media0110.elcinema.com/tvguide/1340_1.png" width="100" height="50">|MBC Iraq|||
 |<img src="https://media0110.elcinema.com/tvguide/1306_1.png" width="100" height="50">|Alrasheed|||
 |<img src="https://media0110.elcinema.com/tvguide/1101_1.png" width="100" height="50">|Aloula|||
@@ -52,7 +52,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1131_1.png" width="100" height="50">|MBC Drama +|||
 |<img src="https://media0110.elcinema.com/tvguide/1194_1.png" width="100" height="50">|MBC Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1297_1.png" width="100" height="50">|SBC|||
-|<img src="https://media0110.elcinema.com/tvguide/1269_1.png" width="100" height="50">|~~Al sharqya~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1269_1.png" width="100" height="50">|Al sharqya|||
 |<img src="https://media0110.elcinema.com/tvguide/1212_1.png" width="100" height="50">|Star Movies|||
 |<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|Al Nahar TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1296_1.png" width="100" height="50">|MTV|||
@@ -106,7 +106,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="" width="100" height="50">|9B969275-E59C-4DD1-8FCA-8B01EAE04909|||
 |<img src="" width="100" height="50">|9ABD32F9-C6D9-4DD5-B936-2C7E6546292E|||
 |<img src="" width="100" height="50">|93000494-0DF8-4107-AF0E-1C99D3DBB2EC|||
-|<img src="https://media0110.elcinema.com/tvguide/1145_1.png" width="100" height="50">|~~Mehwar~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1145_1.png" width="100" height="50">|Mehwar|||
 |<img src="" width="100" height="50">|8C1EC4FC-35E6-4866-A75D-37FCFAE18839|||
 |<img src="https://media0110.elcinema.com/tvguide/1252_1.png" width="100" height="50">|Al Kahera Wal Nas TV 2|||
 |<img src="https://media0110.elcinema.com/tvguide/1199_1.png" width="100" height="50">|CBC Drama|||
@@ -116,7 +116,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="" width="100" height="50">|CD634732-20D1-4137-94E7-939DE93D056D|||
 |<img src="https://media0110.elcinema.com/tvguide/1241_1.png" width="100" height="50">|MBC 3|||
 |<img src="" width="100" height="50">|~~42680C3C-580F-43DA-BDD8-02651BD10F32~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|Nile Life|||
+|<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|~~Nile Life~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|Rotana Comedy|||
 |<img src="https://media0110.elcinema.com/tvguide/1216_1.png" width="100" height="50">|Al Jadeed TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1264_1.png" width="100" height="50">|Al Dafrah|||
@@ -126,7 +126,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1355_1.png" width="100" height="50">|Mix|||
 |<img src="https://media0110.elcinema.com/tvguide/1169_1.png" width="100" height="50">|Dubai TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1283_1.png" width="100" height="50">|Dubai Zaman|||
-|<img src="https://media0110.elcinema.com/tvguide/1371_1.png" width="100" height="50">|~~Mix Bel Araby~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1371_1.png" width="100" height="50">|Mix Bel Araby|||
 |<img src="https://media0110.elcinema.com/tvguide/1261_1.png" width="100" height="50">|Zee alwan|||
 |<img src="" width="100" height="50">|1752F091-A114-4629-BED4-46E0BB488A24|||
 |<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|Rotana Classic|||
@@ -142,7 +142,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1309_1.png" width="100" height="50">|beIN Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1149_1.png" width="100" height="50">|Rotana Khalejia|||
 |<img src="https://media0110.elcinema.com/tvguide/1147_1.png" width="100" height="50">|Rotana Drama|||
-|<img src="https://media0110.elcinema.com/tvguide/1373_1.png" width="100" height="50">|~~Mix ONE~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1373_1.png" width="100" height="50">|Mix ONE|||
 |<img src="" width="100" height="50">|7A8040D9-7BAF-477E-B9F7-8BAB88F677E8|||
 |<img src="https://media0110.elcinema.com/tvguide/1194_1.png" width="100" height="50">|MBCDrama.ae|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1241_1.png" width="100" height="50">|MBC3.ae|ae||
@@ -490,7 +490,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|AlNaharOne.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|MBCMasr2En.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1252_1.png" width="100" height="50">|AlKaheraWalNas.eg|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|NileLife.eg|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|~~NileLife.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|RotanaAflam.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|MbcMasr2.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1156_1.png" width="100" height="50">|NileDrama.eg|eg||
@@ -684,7 +684,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP_d4dzC_OxuU1tK8kVzLy8gTfuoG95QKbCTSAC2aFCPEWe2rByUXS883FBVM&amp;s" width="100" height="50">|~~VH1Classic.fr~~|fr||
 |<img src="https://iptv-epg.org/images/jeQR2oNI2JDplY51BfjeCTXSQbHmHm02lCBdTXomMRiS7SKC2KbROToVTnkqIT7hT4gEk0glBQgo652Q-cd0g_QNPLl_uFjCSDeOiNPySvI7iziLtjI" width="100" height="50">|~~VIAGRANDPARIS.fr~~|fr||
 |<img src="https://iptv-epg.org/images/QQ0xDxH3OASsdiAJObY0lD6hfLPGaygp3D40PGfWqc4DP6fDtEFJorubiTnv5235PUxcrDRtl581-WAbCeM4eStPLLmeZxmqlVINhVRIIRZoa2YbUA" width="100" height="50">|~~VIAMirabelle.fr~~|fr||
-|<img src="https://iptv-epg.org/images/jWivM8u1QPnLdzlt8BTp29Fb2Ji5zxKXPtls4fGtIBMzb1F4JdcFGZN59BdASEY-VEa8Tikf1_hb7ex1zMdoXrUKms5dN7Aws4bV0EEZcpgk0g" width="100" height="50">|VIAVosges.fr|fr||
+|<img src="https://iptv-epg.org/images/jWivM8u1QPnLdzlt8BTp29Fb2Ji5zxKXPtls4fGtIBMzb1F4JdcFGZN59BdASEY-VEa8Tikf1_hb7ex1zMdoXrUKms5dN7Aws4bV0EEZcpgk0g" width="100" height="50">|~~VIAVosges.fr~~|fr||
 |<img src="https://iptv-epg.org/images/5tC62BliYgZyadHCvDfrx5mnSlY3rlE0L6nBYuHpLCSRpddIaIJXwnxEQ4xK0tXjT1gqbWarxu4nqxhpJly4x7nsHxqq0xwdrOJR7cT69w" width="100" height="50">|VICETV.fr|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NEUFBFMTOULONVAR100x100.png" width="100" height="50">|VarAzur.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1102/canal-ouah/CHN43FB/CHN43FB_1102_20241115-fDKx?=.png" width="100" height="50">|ViaGrandParis.fr|fr||
@@ -1069,10 +1069,10 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/y7JcguWAr-BaCpWESyeeRM-PcqJvBKzV6zx3-0XrOgL7euYqbJBD8U38_VQgEbBhKzDmpKz3aECYy44rP6K7whVtmvfrrUgWN0O-SSmDP9Xoz0OYFds" width="100" height="50">|~~Boomerang+1.fr~~|fr||
 |<img src="https://iptv-epg.org/images/9kGKXkwf8Q1PIlqoCxpJvWHV6kBdP7Iu52QU7PlarXtRAwhanjKSnYZqR4_PxvCXrtvX1DOD4wf89u9w-LOubifTZb-pYcY4oO_OIP5vD3CF" width="100" height="50">|BFMParis.fr|fr||
 |<img src="https://iptv-epg.org/images/uA_JIhAUn8NctaIxRMD5W6PBoTLUb5s8LutQ4rX0gyvjWdeGHILX6e5_Z1fbDBeHGHny0cOxQSZMiBwoQnlKgoRWpGgWrrDNiP7dlf0" width="100" height="50">|~~E!.fr~~|fr||
-|<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/viamatele100x100couleur.png" width="100" height="50">|~~viaMaTele.fr~~|fr||
+|<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/viamatele100x100couleur.png" width="100" height="50">|viaMaTele.fr|fr||
 |<img src="https://iptv-epg.org/images/SHyOpCE43wcoBHhzwy9fbtAqpKk9vzNHROuWPmONTmTF_rp7LzYDgc3PmPHT9cIOEMYBXgUopezVbCDBjOGdTyqG8JeF-fI6vJrgBzMT" width="100" height="50">|ERETV.fr|fr||
-|<img src="https://i.imgur.com/tHI2Ewu.png" width="100" height="50">|~~IncroyablesTransformations2424.fr~~|fr||
-|<img src="https://iptv-epg.org/images/XIn-EL4fGzCnIdI3X1D-3Nm5dlIHUfZbRMIRnUt2wlc2dleBZcpimZwAT_11_2mdTWmOxiH29LQSh9N0khNyR4vibALTKpDZP24KgyziVpx7Ez1iNdz74eju1gwPjF49t2eGlMM88Ig" width="100" height="50">|IncroyablesTransformations24_24.fr|fr||
+|<img src="https://i.imgur.com/tHI2Ewu.png" width="100" height="50">|IncroyablesTransformations2424.fr|fr||
+|<img src="https://iptv-epg.org/images/XIn-EL4fGzCnIdI3X1D-3Nm5dlIHUfZbRMIRnUt2wlc2dleBZcpimZwAT_11_2mdTWmOxiH29LQSh9N0khNyR4vibALTKpDZP24KgyziVpx7Ez1iNdz74eju1gwPjF49t2eGlMM88Ig" width="100" height="50">|~~IncroyablesTransformations24_24.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~fa910210e6776e9a.png/480x480/quality/100/infosport.png" width="100" height="50">|InfosportPlus.fr|fr||
 |<img src="https://iptv-epg.org/images/NC50KFd7cCS0YBJX966Y7j6T0yRvrmZC1WvUL0T2AUGKAzM6MXhrB63_zb-LB3cSBGXQC66hsAWk29vMEByQeQbntdhzVVoZVT7J357I54Ryv-LeOWp0Z5flGw" width="100" height="50">|IqraaInternational.fr|fr||
 |<img src="https://iptv-epg.org/images/roOYW7gC0Qg9iJKnlYvHPo87wYEJbb1QTjOmukUWC_XE_p48Vh6PVRFJUmfHGlgsNd5bwgMfvMyu69fTK73Pa_yFtZcbGCYN-7PnmMhXK6Y" width="100" height="50">|IqraaTV.fr|fr||
