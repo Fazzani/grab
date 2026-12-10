@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1365&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=74.36%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=67.91%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -23,8 +23,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 
 |Icon|Channel|Country|Site|
 |:---|:-----:|:-----:|:--:|
-|<img src="https://media0110.elcinema.com/tvguide/1404_1.png" width="100" height="50">|One Movies|||
-|<img src="https://media0110.elcinema.com/tvguide/1330_1.png" width="100" height="50">|Star Action|||
+|<img src="https://media0110.elcinema.com/tvguide/1404_1.png" width="100" height="50">|~~One Movies~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1330_1.png" width="100" height="50">|~~Star Action~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1134_1.png" width="100" height="50">|ON Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1399_1.png" width="100" height="50">|MBC Masr Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1132_1.png" width="100" height="50">|MBC MAX|||
@@ -39,26 +39,26 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1398_1.png" width="100" height="50">|Althania|||
 |<img src="https://media0110.elcinema.com/tvguide/1301_1.png" width="100" height="50">|Alsumaria|||
 |<img src="https://media0110.elcinema.com/tvguide/1340_1.png" width="100" height="50">|MBC Iraq|||
-|<img src="https://media0110.elcinema.com/tvguide/1306_1.png" width="100" height="50">|Alrasheed|||
+|<img src="https://media0110.elcinema.com/tvguide/1306_1.png" width="100" height="50">|~~Alrasheed~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1101_1.png" width="100" height="50">|Aloula|||
 |<img src="https://media0110.elcinema.com/tvguide/1382_1.png" width="100" height="50">|Alaraby TV 2|||
 |<img src="https://media0110.elcinema.com/tvguide/1339_1.png" width="100" height="50">|AlSaeedah|||
 |<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|MBC Egypt|||
 |<img src="https://media0110.elcinema.com/tvguide/1177_1.png" width="100" height="50">|Sama Dubai|||
-|<img src="https://media0110.elcinema.com/tvguide/1334_1.png" width="100" height="50">|Watania 2|||
-|<img src="https://media0110.elcinema.com/tvguide/1308_1.png" width="100" height="50">|Watania1|||
+|<img src="https://media0110.elcinema.com/tvguide/1334_1.png" width="100" height="50">|~~Watania 2~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1308_1.png" width="100" height="50">|~~Watania1~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1227_1.png" width="100" height="50">|Sada El Balad Drama|||
-|<img src="https://media0110.elcinema.com/tvguide/1226_1.png" width="100" height="50">|Sada El Balad|||
+|<img src="https://media0110.elcinema.com/tvguide/1226_1.png" width="100" height="50">|~~Sada El Balad~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1131_1.png" width="100" height="50">|MBC Drama +|||
 |<img src="https://media0110.elcinema.com/tvguide/1194_1.png" width="100" height="50">|MBC Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1297_1.png" width="100" height="50">|SBC|||
 |<img src="https://media0110.elcinema.com/tvguide/1269_1.png" width="100" height="50">|Al sharqya|||
-|<img src="https://media0110.elcinema.com/tvguide/1212_1.png" width="100" height="50">|Star Movies|||
-|<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|Al Nahar TV|||
+|<img src="https://media0110.elcinema.com/tvguide/1212_1.png" width="100" height="50">|~~Star Movies~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|~~Al Nahar TV~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1296_1.png" width="100" height="50">|MTV|||
 |<img src="https://media0110.elcinema.com/tvguide/1341_1.png" width="100" height="50">|LBC|||
 |<img src="https://media0110.elcinema.com/tvguide/1257_1.png" width="100" height="50">|OSN TV Comedy|||
-|<img src="https://media0110.elcinema.com/tvguide/1395_1.png" width="100" height="50">|OSN TV Crime|||
+|<img src="https://media0110.elcinema.com/tvguide/1395_1.png" width="100" height="50">|~~OSN TV Crime~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1211_1.png" width="100" height="50">|OSN TV Movies Action|||
 |<img src="https://media0110.elcinema.com/tvguide/1327_1.png" width="100" height="50">|BeIn Series HD 1|||
 |<img src="https://media0110.elcinema.com/tvguide/1392_1.png" width="100" height="50">|OSN TV Movies Family|||
@@ -74,19 +74,19 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1367_1.png" width="100" height="50">|Utv|||
 |<img src="https://media0110.elcinema.com/tvguide/1394_1.png" width="100" height="50">|OSN TV Showcase|||
 |<img src="https://media0110.elcinema.com/tvguide/1242_1.png" width="100" height="50">|Network Arabic|||
-|<img src="https://media0110.elcinema.com/tvguide/1390_1.png" width="100" height="50">|OSN TV Yahala Bil Arabi|||
-|<img src="https://media0110.elcinema.com/tvguide/1205_1.png" width="100" height="50">|OSN Ya Hala|||
+|<img src="https://media0110.elcinema.com/tvguide/1390_1.png" width="100" height="50">|~~OSN TV Yahala Bil Arabi~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1205_1.png" width="100" height="50">|~~OSN Ya Hala~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1304_1.png" width="100" height="50">|Nessma|||
 |<img src="https://media0110.elcinema.com/tvguide/1246_1.png" width="100" height="50">|LDC|||
 |<img src="https://media0110.elcinema.com/tvguide/1366_1.png" width="100" height="50">|Thikrayat Tv|||
 |<img src="https://media0110.elcinema.com/tvguide/1176_1.png" width="100" height="50">|Cima|||
 |<img src="" width="100" height="50">|~~B0DBD19A-9F44-4197-BD09-2B6A5F315F3B~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1317_1.png" width="100" height="50">|Oman|||
+|<img src="https://media0110.elcinema.com/tvguide/1317_1.png" width="100" height="50">|~~Oman~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1203_1.png" width="100" height="50">|ON E|||
 |<img src="https://media0110.elcinema.com/tvguide/1405_1.png" width="100" height="50">|One Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1168_1.png" width="100" height="50">|LBCI|||
 |<img src="https://media0110.elcinema.com/tvguide/1156_1.png" width="100" height="50">|Nile Drama|||
-|<img src="https://media0110.elcinema.com/tvguide/1329_1.png" width="100" height="50">|Star World|||
+|<img src="https://media0110.elcinema.com/tvguide/1329_1.png" width="100" height="50">|~~Star World~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1223_1.png" width="100" height="50">|Al Nahar Drama|||
 |<img src="https://media0110.elcinema.com/tvguide/1352_1.png" width="100" height="50">|Saudiya TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1174_1.png" width="100" height="50">|Al Kahera Wal Nas TV|||
@@ -123,7 +123,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1312_1.png" width="100" height="50">|Al Aoula Morocco|||
 |<img src="" width="100" height="50">|522050CE-EBD3-43EA-B636-42B034FDC05C|||
 |<img src="https://media0110.elcinema.com/tvguide/1280_1.png" width="100" height="50">|TeN|||
-|<img src="https://media0110.elcinema.com/tvguide/1355_1.png" width="100" height="50">|Mix|||
+|<img src="https://media0110.elcinema.com/tvguide/1355_1.png" width="100" height="50">|~~Mix~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1169_1.png" width="100" height="50">|Dubai TV|||
 |<img src="https://media0110.elcinema.com/tvguide/1283_1.png" width="100" height="50">|Dubai Zaman|||
 |<img src="https://media0110.elcinema.com/tvguide/1371_1.png" width="100" height="50">|Mix Bel Araby|||
@@ -163,43 +163,43 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1177_1.png" width="100" height="50">|SamaDubai.ae|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1354_1.png" width="100" height="50">|MBC5.ae|ae||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180010/canal-ouah/CHN43FB/CRTV_myCANAL_640x480?=.png" width="100" height="50">|CRTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180689/canal-ouah/CHN43FB/FBNOV" width="100" height="50">|NovelasTVIvoire.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180689/canal-ouah/CHN43FB/FBNOV" width="100" height="50">|~~NovelasTVIvoire.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180069/canal-ouah/CHN43FB/ORTM1_myCANAL_640x480?=.png" width="100" height="50">|ORTM.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180403/canal-ouah/CHN43FB/CANALFAMILY_640x480-Copie-bGbx?=.png" width="100" height="50">|CanalPlusFamilyOuest.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180403/canal-ouah/CHN43FB/CANALFAMILY_640x480-Copie-bGbx?=.png" width="100" height="50">|~~CanalPlusFamilyOuest.af~~|af||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/TV_Congo_color.png" width="100" height="50">|TVCongo.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180270/canal-ouah/CHN43FB/Nollywood_FB?=.png" width="100" height="50">|NollywoodTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180270/canal-ouah/CHN43FB/Nollywood_FB?=.png" width="100" height="50">|~~NollywoodTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180178/canal-ouah/CHN43FB/LIPTAKO_TV_640x480?=.png" width="100" height="50">|LiptakoTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180668/canal-ouah/CHN43FB/CRTVNEWS_myCANAL_640x480?=.png" width="100" height="50">|CRTVNews.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180207/canal-ouah/CHN43FN/BENINTV_640x480-2k7s?=.png" width="100" height="50">|ORTB.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180302/canal-ouah/CHN43FB/CANALMAGIC_640x480AFRIQUE-IjDz?=.png" width="100" height="50">|CanalPlusEllesCentre.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180302/canal-ouah/CHN43FB/CANALMAGIC_640x480AFRIQUE-IjDz?=.png" width="100" height="50">|~~CanalPlusEllesCentre.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180546/canal-ouah/CHN43FB/C3BENIN_myCANAL_640x480-Copie?=.png" width="100" height="50">|Canal3Benin.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180323/canal-ouah/CHN43FB/LMTV_myCANAL_640x480?=.png" width="100" height="50">|Lmtv.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180795/canal-ouah/CHN43FB/CANAL3BURKINA_myCANAL_640x480?=.png" width="100" height="50">|Canal3Burkina.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180931/canal-ouah/CHN43FB/LUDIKIDS_myCANAL_640x480?=.png" width="100" height="50">|LudikidsOi.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180626/canal-ouah/CHN43FB/CANALACTION_640x480-Copie-dxUS?=.png" width="100" height="50">|CanalPlusActionCentre.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180600/canal-ouah/CHN43FB/NOLLYWOODTVEPIC_POURFONDBLANC_640x480?=.png" width="100" height="50">|NollywoodEpic.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180645/canal-ouah/CHN43FB/CANALACTION_640x480-Copie-465H?=.png" width="100" height="50">|CanalPlusActionOuest.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180016/canal-ouah/CHN43FB/CANALCINEMA_640x480-Copie-VihO?=.png" width="100" height="50">|CanalPlusCinemaOuest.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180125/canal-ouah/CHN43FB/CANALCINEMA_640x480-Copie-0kd0?=.png" width="100" height="50">|CanalPlusCinemaCentre.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180600/canal-ouah/CHN43FB/NOLLYWOODTVEPIC_POURFONDBLANC_640x480?=.png" width="100" height="50">|~~NollywoodEpic.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180645/canal-ouah/CHN43FB/CANALACTION_640x480-Copie-465H?=.png" width="100" height="50">|~~CanalPlusActionOuest.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180016/canal-ouah/CHN43FB/CANALCINEMA_640x480-Copie-VihO?=.png" width="100" height="50">|~~CanalPlusCinemaOuest.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180125/canal-ouah/CHN43FB/CANALCINEMA_640x480-Copie-0kd0?=.png" width="100" height="50">|~~CanalPlusCinemaCentre.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160195/canal-ouah/CHN43FB/ORTC_myCANAL_640x480?=.png" width="100" height="50">|ORTC.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180144/canal-ouah/CHN43FB/CANALFAMILY_640x480-Copie-h7xN?=.png" width="100" height="50">|CanalPlusFamilyCentre.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180326/canal-ouah/CHN43FB/TV10RWANDA_myCANAL_640x480?=.png" width="100" height="50">|TV10.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180326/canal-ouah/CHN43FB/TV10RWANDA_myCANAL_640x480?=.png" width="100" height="50">|~~TV10.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180627/canal-ouah/CHN43FB/MISHAPIVOICETV_myCANAL_640x480?=.png" width="100" height="50">|~~Mishapi.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180397/canal-ouah/CHN43FB/ORTM2_myCANAL_640x480?=.png" width="100" height="50">|ORTM2.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180380/canal-ouah/CHN43FB/DIGITALCONGO_myCANAL_640x480?=.png" width="100" height="50">|DigitalCongo.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180025/canal-ouah/CHN43FB/INFOTV_myCANAL_640x480?=.png" width="100" height="50">|InfoTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180025/canal-ouah/CHN43FB/INFOTV_myCANAL_640x480?=.png" width="100" height="50">|~~InfoTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180702/canal-ouah/CHN43FB/DORCELTVAFRICA_POURFB_RVB?=.png" width="100" height="50">|DorcelTVAfrica.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180251/canal-ouah/CHN43FB/RWANDATV_myCANAL_640x480?=.png" width="100" height="50">|RwandaTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180251/canal-ouah/CHN43FB/RWANDATV_myCANAL_640x480?=.png" width="100" height="50">|~~RwandaTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180062/canal-ouah/CHN43FB/RTNKTV_myCANAL_640x480" width="100" height="50">|~~Rtnk.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180779/canal-ouah/CHN43FB/RTDS_640x480-uTGT?=.png" width="100" height="50">|Rtds.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180399/canal-ouah/CHN43FB/RTD_myCANAL_640x480?=.png" width="100" height="50">|Rtd.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180031/canal-ouah/CHN43FB/RTCE_myCANAL_640x480?=.png" width="100" height="50">|Rtce.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180425/canal-ouah/CHN43FB/ESPACETV_myCANAL_640x480?=.png" width="100" height="50">|EspaceTV.af|af||
 |<img src="http://cdn.startimestv.com/static/files/console/bb61d558-adab-45ed-86c8-4cdf317792a4.png?l=320" width="100" height="50">|PassionNovelas.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180778/canal-ouah/CHN43FB/RENOUVEAUTV_myCANAL_640x480?=.png" width="100" height="50">|RenouveauTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180778/canal-ouah/CHN43FB/RENOUVEAUTV_myCANAL_640x480?=.png" width="100" height="50">|~~RenouveauTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180664/canal-ouah/CHN43FB/SAVANETV_myCANAL_640x480?=.png" width="100" height="50">|SavaneTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180208/canal-ouah/CHN43FB/RTNC_POURFB_640x480-KFoj?=.png" width="100" height="50">|RTNC.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180064/canal-ouah/CHN43FB/HOREBTV_myCANAL_640x480?=.png" width="100" height="50">|HorebTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180208/canal-ouah/CHN43FB/RTNC_POURFB_640x480-KFoj?=.png" width="100" height="50">|~~RTNC.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180064/canal-ouah/CHN43FB/HOREBTV_myCANAL_640x480?=.png" width="100" height="50">|~~HorebTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180061/canal-ouah/CHN43FB/HOPETV_myCANAL_640x480" width="100" height="50">|~~HopeTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180017/canal-ouah/CHN43FB/RTG2GUINEE_640x480-Copie-lVsu?=.png" width="100" height="50">|RTG2.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180202/canal-ouah/CHN43FB/RTGGUINEE_640x480-Copie-7qBj?=.png" width="100" height="50">|RTG.af|af||
@@ -220,8 +220,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/TFM_color.png" width="100" height="50">|TFM.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180628/canal-ouah/CHN43FB/CANALPOP_640x480-Copie-XrvL?=.png" width="100" height="50">|~~CanalPlusPopCentre.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180646/canal-ouah/CHN43FB/CANALPOP_OUEST_myCANAL_640x480" width="100" height="50">|~~CanalPlusPopOuest.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180129/canal-ouah/CHN43FB/CANALPREMIERE_640x480-Copie-1Uza?=.png" width="100" height="50">|CanalPlusPremiereCentre.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180018/canal-ouah/CHN43FB/CANALPREMIERE_640x480-Copie-YBjd?=.png" width="100" height="50">|CanalPlusPremiereOuest.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180129/canal-ouah/CHN43FB/CANALPREMIERE_640x480-Copie-1Uza?=.png" width="100" height="50">|~~CanalPlusPremiereCentre.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180018/canal-ouah/CHN43FB/CANALPREMIERE_640x480-Copie-YBjd?=.png" width="100" height="50">|~~CanalPlusPremiereOuest.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180625/canal-ouah/CHN43FB/CANALSPORT1_640x480-Copie-BcOp?=.png" width="100" height="50">|~~CanalPlusSport1.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180124/canal-ouah/CHN43FB/CANALSPORT2_640x480-Copie-Lkew?=.png" width="100" height="50">|~~CanalPlusSport2.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180149/canal-ouah/CHN43FB/CANALSPORT3_640x480-Copie-K76P?=.png" width="100" height="50">|~~CanalPlusSport3.af~~|af||
@@ -235,7 +235,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180828/canal-ouah/CHN43FB/SUDPREMIERE_myCANAL_640x480?=.png" width="100" height="50">|Sud1ere.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180404/canal-ouah/CHN43FB/ONETV_TOGO_myCANAL_640x480?=.png" width="100" height="50">|OneTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180640/canal-ouah/CHN43FB/KALACTV_myCANAL_640x480?=.png" width="100" height="50">|KalacTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180602/canal-ouah/CHN43FB/CISTV_myCANAL_640x480?=.png" width="100" height="50">|CisTV.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180602/canal-ouah/CHN43FB/CISTV_myCANAL_640x480?=.png" width="100" height="50">|~~CisTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180311/canal-ouah/CHN43FB/PASSIONBOLLYWOOD_640x480-Copie-EFiz?=.png" width="100" height="50">|PASSIONBOLLYWOOD.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180976/canal-ouah/CHN43FB/SOSDOCTEURTV_myCANAL_640x480?=.png" width="100" height="50">|~~SosDocteurTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180393/canal-ouah/CHN43FB/CANALSPORT4_640x480-Copie-h9hW?=.png" width="100" height="50">|~~CanalPlusSport4.af~~|af||
@@ -249,11 +249,11 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media.umbraco.io/trace-backoffice/su4mcbo3/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-mboa-cameroon_1200x800_v1.jpg" width="100" height="50">|TraceMboa.af|af||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~6a91062160bc2fc1.png/480x480/quality/100/africa-24.png" width="100" height="50">|Africa24.af|af||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NCI100x100couleurNCI.png" width="100" height="50">|NCI.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180166/canal-ouah/CHN43FB/AFRICABLE_myCANAL_640x480?=.png" width="100" height="50">|Africable.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180193/canal-ouah/CHN43FB/VOXAFRICAPOURFB_myCANAL_640x480?=.png" width="100" height="50">|VoxAfrica.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180166/canal-ouah/CHN43FB/AFRICABLE_myCANAL_640x480?=.png" width="100" height="50">|~~Africable.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180193/canal-ouah/CHN43FB/VOXAFRICAPOURFB_myCANAL_640x480?=.png" width="100" height="50">|~~VoxAfrica.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180959/canal-ouah/CHN43FB/NATHAN_myCANAL_640x480?=.png" width="100" height="50">|NathanPlus.af|af||
 |<img src="http://cdn.startimestv.com/static/image/product/10616362_1471933426390811_2838520457749399231_n.jpg" width="100" height="50">|Arewa24.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180272/canal-ouah/CHN43FB/TVT_myCANAL_640x480?=.png" width="100" height="50">|TVTogo.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180272/canal-ouah/CHN43FB/TVT_myCANAL_640x480?=.png" width="100" height="50">|~~TVTogo.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180215/canal-ouah/CHN43FB/VOIR_PLUS_FB_myCANAL_640x480?=.png" width="100" height="50">|VoirPlus.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180499/canal-ouah/CHN43FB/TGB_myCANAL_640x480?=.png" width="100" height="50">|Tgb.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180378/canal-ouah/CHN43FB/ASONGATV_myCANAL_640x480?=.png" width="100" height="50">|AsongaTV.af|af||
@@ -265,7 +265,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media.umbraco.io/trace-backoffice/m5thaean/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-gospel-nigeria-east-africa_1200x800_v1.jpg" width="100" height="50">|TraceGospel.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180265/canal-ouah/CHN43FB/MELODY_D_AFRIQUE_myCANAL_640x480?=.png" width="100" height="50">|MelodyDAfrique.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180204/canal-ouah/CHN43FB/TELECONGO_myCANAL_640x480?=.png" width="100" height="50">|TeleCongo.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180396/canal-ouah/CHN43FB/ZMAGIC_640x480-U141?=.png" width="100" height="50">|ZeeMagic.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180396/canal-ouah/CHN43FB/ZMAGIC_640x480-U141?=.png" width="100" height="50">|~~ZeeMagic.af~~|af||
 |<img src="https://media.umbraco.io/trace-backoffice/t3iav1hu/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-kitoko-congo_1200x800_v1.png" width="100" height="50">|TraceKitoko.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180665/canal-ouah/CHN43FB/MOLIERETV_myCANAL_640x480?=.png" width="100" height="50">|MoliereTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180079/canal-ouah/CHN43FB/TCHADINFOTV_myCANAL_640x4801-TvVb?=.png" width="100" height="50">|TchadInfos.af|af||
@@ -458,10 +458,10 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="" width="100" height="50">|VEDIA.ch|ch||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/80452689?=.png" width="100" height="50">|TeleBielingue.ch|ch||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/80452691?=.png" width="100" height="50">|RSI1.ch|ch||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180580/canal-ouah/CHN43FB/IVOIRETVMUSIC_myCANAL_640x480?=.png" width="100" height="50">|IVOIRETVMusic.ci|ci||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180580/canal-ouah/CHN43FB/IVOIRETVMUSIC_myCANAL_640x480?=.png" width="100" height="50">|~~IVOIRETVMusic.ci~~|ci||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180681/canal-ouah/CHN43FB/AIVOIRE?=.png" width="100" height="50">|APlusIvoire.ci|ci||
 |<img src="https://media.umbraco.io/trace-backoffice/bf1boec4/logo_traceplus_trace-ivoire_eng_color_rgb.png" width="100" height="50">|Trace.ci|ci||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180271/canal-ouah/CHN43FB/New_RTI2_myCANAL_640x480?=.png" width="100" height="50">|RTI2.ci|ci||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180271/canal-ouah/CHN43FB/New_RTI2_myCANAL_640x480?=.png" width="100" height="50">|~~RTI2.ci~~|ci||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180171/canal-ouah/CHN43FB/RTI1_myCANAL_640x480?=.png" width="100" height="50">|RTI1.ci|ci||
 |<img src="" width="100" height="50">|~~ChinaMovieChannel.cn~~|cn||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/Dragon_TV_color.png" width="100" height="50">|ShanghaiDragonTV.cn|cn||
@@ -487,7 +487,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|RotanaClassic.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|MBCEgyptAr.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1198_1.png" width="100" height="50">|CBC.eg|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|AlNaharOne.eg|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|~~AlNaharOne.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|MBCMasr2En.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1252_1.png" width="100" height="50">|AlKaheraWalNas.eg|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|~~NileLife.eg~~|eg||
@@ -610,8 +610,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://static.wikia.nocookie.net/logopedia/images/3/3c/PITCHOUN_TV_2018.png" width="100" height="50">|TVPitchoun.fr|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/100x100tv2com.png" width="100" height="50">|TV2Com.fr|fr||
 |<img src="https://iptv-epg.org/images/EH4yfv--GxHolAyD_8U4OpMiulW70weftcHJU4iVqiIiuGh7oQwtPu79eDYDFnHgfU7Wb4D0t1ElbAspYwk_-EhxZllm0cIEexVTsTYbyaa4" width="100" height="50">|TV5Monde.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180105/canal-ouah/CHN43FB/TV5MONDEAFRIQUE_640x480-SLr8?=.png" width="100" height="50">|TV5MondeAfrique.fr|fr||
-|<img src="" width="100" height="50">|TV5MondeAmeriqueLatine.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180105/canal-ouah/CHN43FB/TV5MONDEAFRIQUE_640x480-SLr8?=.png" width="100" height="50">|~~TV5MondeAfrique.fr~~|fr||
+|<img src="" width="100" height="50">|~~TV5MondeAmeriqueLatine.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIp5gn02MpoZFNnXjMbIY8RwgAw56wNab_U0Ci0T7uh0oD8kfMUkRQdo443WU&amp;s" width="100" height="50">|TV5MondeAsie.fr|fr||
 |<img src="" width="100" height="50">|TV5MondeEtatsUnis.fr|fr||
 |<img src="https://focus.telerama.fr/500x500/0000/00/01/clear-232.png" width="100" height="50">|TV5MondeEurope.fr|fr||
@@ -734,7 +734,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/-5MZRv9I_rog4NXhsUr8S6Ns_Hqozmq5fEytAMCTPc4m7jMU0-9L7PIlmo8nBoEwOoDxl06bES3LTq6IMe_IyGJ39jj3kLpyfLjB_H1hgy69jg" width="100" height="50">|ProSieben.fr|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NEUFBFMMARSEILLEPROV100x100.png" width="100" height="50">|ProvenceAzur.fr|fr||
 |<img src="https://iptv-epg.org/images/hwg05Gz_3qvcGG03fq3ji2X8ESwVZ46CUoCD1sUUYlD-xp1I8Q4Q6rqkbed9JGs20OGgQRb1EgR0fbDyyEB7zzoQy5A0vX54yMfNq2uv2eZJohkr" width="100" height="50">|PublicSenat.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1184/canal-ouah/CHN43FB/CHN43FB_1184_20251013-vXEp?=.png" width="100" height="50">|Pulaagu.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1184/canal-ouah/CHN43FB/CHN43FB_1184_20251013-vXEp?=.png" width="100" height="50">|~~Pulaagu.fr~~|fr||
 |<img src="https://iptv-epg.org/images/gHMHIL6ipl1cxPCa2v56nMzHajN-lJPx2EQQts0tsL_VVpLHcO5NdVe--SPoKRS_jy9fgqqtmlyqgBCg6I6hw593UesZ2ggUXTDdckGOFgDjRg" width="100" height="50">|RAISCUOLA.fr|fr||
 |<img src="https://iptv-epg.org/images/9KdFiGK8aJIPgqAKAaKZzsvyU3r7WL9eubXlzg7K3KeyY_se1tIaepwhdt8pPEaaIESEkVGVVhMnuRuA-4X8lnx7Tr1EOjrUu7rIUEzBnP3WWw" width="100" height="50">|~~RAISTORIA.fr~~|fr||
 |<img src="https://iptv-epg.org/images/tmJj2fB0Rr6w5mWdlu6wLGVxxN4NqNwdbm75VCTOflm8ItE6KrYzj_AEQ2riMcR5hk8K1eKIF4XPUU0pruVcUQ3n9fnaFVwicmgCb_YwYCH8XNGM8A" width="100" height="50">|~~RCStrasbourg.fr~~|fr||
@@ -805,7 +805,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://provider-static.plex.tv/epg/cms/production/f161e843-a9db-4a63-8058-2f46600f5ae7/FR_FAST_Plex_ThrillerTV_logo_dark.png" width="100" height="50">|~~SonyOneSeriesThriller.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnOTBqGzG7wD9tD1GZgvbRa1UWRgpTwzxlswxhK5PspNVtF139wxKdGV_mpE&amp;s" width="100" height="50">|~~SouvenirsFromEarth.fr~~|fr||
 |<img src="https://iptv-epg.org/images/Tlrj-z2Oa4MxnKgZAo5nawkEoxJwW_IZZn32-vRku8ZqgQ49tGJUgRJwT1yanyLyWWAcDP8sjeX1aJhH_m95MJK0hXnYs3U8QzaGHnRhnu22_A" width="100" height="50">|SportEnFrance.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/72/canal-ouah/CHN43FB/CHN43FB_72_20261007-VG6S?=.png" width="100" height="50">|SportPlus.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/72/canal-ouah/CHN43FB/CHN43FB_72_20261007-VG6S?=.png" width="100" height="50">|~~SportPlus.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXi7vs8TNuYmCbPMi6jy5vP0i11qA4FJwHD6Eak-PNpqBkBAQEvjmx7zWfBg&amp;s" width="100" height="50">|StPierreEtMiquelon1.fr|fr||
 |<img src="https://iptv-epg.org/images/7L7pLRF5plKuajBqDZyWcM9spFCnH532W-oIOGUC0J1FH0tqP8CBNX8B3CUbNUs2eeG8Rh20lmdDkMxmT5dDeQFhu6QZ6LlWLGZ69czbXXQyGUI0n-4Dbw" width="100" height="50">|~~StadeBrestois29.fr~~|fr||
 |<img src="https://iptv-epg.org/images/JuSeGLbWfieBbNF3-iD0hi8uS2rBexSGKeFaPjgpRM1uvb9QjKSnzvP4dcGSTtFhe2nZe1WlfiaXrgQ2GcQL-akeSDDcAlNC9kVXtMSKtoV8xmWmCQ" width="100" height="50">|~~StadeDeReims.fr~~|fr||
@@ -820,29 +820,29 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~a0c591e8c97c5f9d.png/480x480/quality/100/canal-kids.png" width="100" height="50">|CanalPlusKIDS.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~82089336e45e2d47.png/480x480/quality/100/canal-ligue-1.png" width="100" height="50">|CanalPlusLigue1.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1135/canal-ouah/CHN43FB/CHN43FB_1135_10092024-NNKZ?=.png" width="100" height="50">|CanalPlusLive1.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1144/canal-ouah/CHN43FB/CHN43FB_1144_20240910-_8oo?=.png" width="100" height="50">|CanalPlusLive10.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1145/canal-ouah/CHN43FB/CHN43FB_1145_20240910-x1TP?=.png" width="100" height="50">|CanalPlusLive11.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1144/canal-ouah/CHN43FB/CHN43FB_1144_20240910-_8oo?=.png" width="100" height="50">|~~CanalPlusLive10.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1145/canal-ouah/CHN43FB/CHN43FB_1145_20240910-x1TP?=.png" width="100" height="50">|~~CanalPlusLive11.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1146/canal-ouah/CHN43FB/CHN43FB_1146_20240910-40D_?=.png" width="100" height="50">|CanalPlusLive12.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1147/canal-ouah/CHN43FB/CHN43FB_1147_20240910-Ip9r?=.png" width="100" height="50">|CanalPlusLive13.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1148/canal-ouah/CHN43FB/CHN43FB_1148_20240910-ulgW?=.png" width="100" height="50">|CanalPlusLive14.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1149/canal-ouah/CHN43FB/CHN43FB_1149_20240910-Ga-Z?=.png" width="100" height="50">|CanalPlusLive15.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1150/canal-ouah/CHN43FB/CHN43FB_1150_20240910-K1Su?=.png" width="100" height="50">|CanalPlusLive16.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1151/canal-ouah/CHN43FB/CHN43FB_1151_20240910-H0Di?=.png" width="100" height="50">|CanalPlusLive17.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1152/canal-ouah/CHN43FB/CHN43FB_1152_20240910-Fmmk?=.png" width="100" height="50">|CanalPlusLive18.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1153/canal-ouah/CHN43FB/CHN43FB_1153_20240910-jfiB?=.png" width="100" height="50">|CanalPlusLive19.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1147/canal-ouah/CHN43FB/CHN43FB_1147_20240910-Ip9r?=.png" width="100" height="50">|~~CanalPlusLive13.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1148/canal-ouah/CHN43FB/CHN43FB_1148_20240910-ulgW?=.png" width="100" height="50">|~~CanalPlusLive14.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1149/canal-ouah/CHN43FB/CHN43FB_1149_20240910-Ga-Z?=.png" width="100" height="50">|~~CanalPlusLive15.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1150/canal-ouah/CHN43FB/CHN43FB_1150_20240910-K1Su?=.png" width="100" height="50">|~~CanalPlusLive16.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1151/canal-ouah/CHN43FB/CHN43FB_1151_20240910-H0Di?=.png" width="100" height="50">|~~CanalPlusLive17.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1152/canal-ouah/CHN43FB/CHN43FB_1152_20240910-Fmmk?=.png" width="100" height="50">|~~CanalPlusLive18.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1153/canal-ouah/CHN43FB/CHN43FB_1153_20240910-jfiB?=.png" width="100" height="50">|~~CanalPlusLive19.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1136/canal-ouah/CHN43FB/CHN43FB_1136_20240910-9f4P?=.png" width="100" height="50">|CanalPlusLive2.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1137/canal-ouah/CHN43FB/CHN43FB_1137_20240910-oIpK?=.png" width="100" height="50">|CanalPlusLive3.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1138/canal-ouah/CHN43FB/CHN43FB_1138_20240910-Ejre?=.png" width="100" height="50">|CanalPlusLive4.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1139/canal-ouah/CHN43FB/CHN43FB_1139_20240910-2Z2M?=.png" width="100" height="50">|CanalPlusLive5.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1140/canal-ouah/CHN43FB/CHN43FB_1140_20240910-9Csx?=.png" width="100" height="50">|CanalPlusLive6.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1138/canal-ouah/CHN43FB/CHN43FB_1138_20240910-Ejre?=.png" width="100" height="50">|~~CanalPlusLive4.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1139/canal-ouah/CHN43FB/CHN43FB_1139_20240910-2Z2M?=.png" width="100" height="50">|~~CanalPlusLive5.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1140/canal-ouah/CHN43FB/CHN43FB_1140_20240910-9Csx?=.png" width="100" height="50">|~~CanalPlusLive6.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1141/canal-ouah/CHN43FB/CHN43FB_1141_20240910-56u_?=.png" width="100" height="50">|CanalPlusLive7.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1142/canal-ouah/CHN43FB/CHN43FB_1142_20240910-kFEr?=.png" width="100" height="50">|CanalPlusLive8.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1143/canal-ouah/CHN43FB/CHN43FB_1143_20240910-vvez?=.png" width="100" height="50">|CanalPlusLive9.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1142/canal-ouah/CHN43FB/CHN43FB_1142_20240910-kFEr?=.png" width="100" height="50">|~~CanalPlusLive8.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1143/canal-ouah/CHN43FB/CHN43FB_1143_20240910-vvez?=.png" width="100" height="50">|~~CanalPlusLive9.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~6f1b7ba211ef9b56.png/480x480/quality/100/canal-premier-league.png" width="100" height="50">|CanalPlusPremierLeague.fr|fr||
 |<img src="https://focus.telerama.fr/500x500/0000/00/01/clear-1563.png" width="100" height="50">|CanalPlusSeries.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~2b97b0fb1264c28d.png/480x480/quality/100/canal-sport.png" width="100" height="50">|CanalPlusSport.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~c883cdc8949cc276.png/480x480/quality/100/canal-sport-360.png" width="100" height="50">|CanalPlusSport360.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/71805593?=.png" width="100" height="50">|CanalPlusUHD.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/71805593?=.png" width="100" height="50">|~~CanalPlusUHD.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~335ee2c06aacae64.png/480x480/quality/100/canal-foot.png" width="100" height="50">|CanalPlusFoot.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~b0dab3f2632272a9.png/480x480/quality/100/canal-docs.png" width="100" height="50">|CanalPlusDocs.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~0b078790aeb2d121.png/480x480/quality/100/canal-cinema.png" width="100" height="50">|CanalPlusCinema.fr|fr||
@@ -1199,13 +1199,13 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/j7AJQ03jGar4JqE97vS00KU6pTbrKzW9ytnNSaRWQTxfpCsTEc6rRbeCN6v3U986XWvaciMkQLnSDikJHnUoNiuM36ReKMmUBIJS512ZiDIZAQ" width="100" height="50">|~~ElBiladTV.fr~~|fr||
 |<img src="https://iptv-epg.org/images/lgR5l7eddJoOeZWo3VO5rsCjK0z4VztqiOWGBhuhQKKJRC1uCrwvpzTt4_Q-tqsGS9jfr64IHg-CPQN5qakqe94Z6V0HT_2gv4tm5EdmqLBD" width="100" height="50">|Euronews.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~34df6f95d8064751.png/480x480/quality/100/eurochannel.png" width="100" height="50">|Eurochannel.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/650/canal-ouah/CHN43FB/CHN43FB_650_20220110?=.png" width="100" height="50">|Eurosport3605.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/651/canal-ouah/CHN43FB/CHN43FB_651_20220110?=.png" width="100" height="50">|Eurosport3606.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/652/canal-ouah/CHN43FB/CHN43FB_652_20220110?=.png" width="100" height="50">|Eurosport3607.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/650/canal-ouah/CHN43FB/CHN43FB_650_20220110?=.png" width="100" height="50">|~~Eurosport3605.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/651/canal-ouah/CHN43FB/CHN43FB_651_20220110?=.png" width="100" height="50">|~~Eurosport3606.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/652/canal-ouah/CHN43FB/CHN43FB_652_20220110?=.png" width="100" height="50">|~~Eurosport3607.fr~~|fr||
 |<img src="https://iptv-epg.org/images/t1l8ehUDb_4gYBC1qx-G9l_mNen6VW5XCEoD8E98VxMicmCsbU3-CaUR3NL6-Ss0PwglvItzk-i0rHZb46NB1IW4hA8Ac9T8OyR9qCs958A" width="100" height="50">|Equidia.fr|fr||
 |<img src="https://iptv-epg.org/images/NGX0L84G0_o8eYJeYe5WNsf4kYhN0jujUdFOdOzkNSbdtnaFwRmxUJ2fWgn3pRWBRPW9XFo-rhpEPwY92yXj-_seSWiz3jCKlYpibsiBOcbT4NodQ5QMcvWv3tk37NOFDQ" width="100" height="50">|~~EnquetesCriminelles24_24.fr~~|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/653/canal-ouah/CHN43FB/CHN43FB_653_20220110?=.png" width="100" height="50">|Eurosport3608.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1105/canal-ouah/CHN43FB/CHN43FB_1105_07162024-YTyZ?=.png" width="100" height="50">|Eurosport3609.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/653/canal-ouah/CHN43FB/CHN43FB_653_20220110?=.png" width="100" height="50">|~~Eurosport3608.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1105/canal-ouah/CHN43FB/CHN43FB_1105_07162024-YTyZ?=.png" width="100" height="50">|~~Eurosport3609.fr~~|fr||
 |<img src="https://iptv-epg.org/images/aodCS_ifJSn7akaQcURsD2b5Qr_1y5Foe66gdXO7bzQSUp3PQsM5mO2VFBCDvagdtBr0av5RFiM6CbRx0a2PHrMdYB4Ij-7wr-B72sgLgGI8Yw2CBOHF" width="100" height="50">|~~Eurosport360_1.fr~~|fr||
 |<img src="https://iptv-epg.org/images/1S8CX-PsAOu-cWfByB84RezmmNk82chLenm9gWvLWF0MFO4q76psZrS9X9Y3_rR8lHGsMEeABKUpOu0cQ8Mvld_5dWw0QTem5NL-vemeJEyyosKR8UsP" width="100" height="50">|~~Eurosport360_2.fr~~|fr||
 |<img src="https://iptv-epg.org/images/5cW-nvOsztCFp2Z_5K3NXh_9LT2OlcoO66FYJuxuJx21ve6litTnGAP3a9ZcZlEhALyWlfxtab57lmKvUve2DYfwk6RXcgllgVRJe_B0KpO0KtUoF6_X" width="100" height="50">|~~Eurosport360_3.fr~~|fr||
@@ -1215,42 +1215,42 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/cjrQv1tK12Zg5t8u5VPF9LW8X8R3m2njcCKmUw6Hiv-p1VkQNZpywad8IqLueMj3q5IS_ykHv5d4n8ljyGIUYhENmAQzd2qfV_E27cUyXpiFT0n-GoZ0" width="100" height="50">|~~Eurosport360_7.fr~~|fr||
 |<img src="https://iptv-epg.org/images/eycISwWMRclpyvP7n-S3xhBaR9RtQS5PJzpr8P31Aad_1K4IZCbnwZvgkjXUVHYGktD9FPuvwtXvnHcAZBNrKUwim61dn54YslXd4dQtWFRlsDF9tdLy" width="100" height="50">|~~Eurosport360_8.fr~~|fr||
 |<img src="https://i.imgur.com/BhT1VQo.png" width="100" height="50">|EnquetesCriminelles2424.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/101/canal-ouah/CHN43FB/CHN43FB_101_20220110?=.png" width="100" height="50">|EurosportInternational1.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/74042707?=.png" width="100" height="50">|EvenementsSports4KUHD.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/101/canal-ouah/CHN43FB/CHN43FB_101_20220110?=.png" width="100" height="50">|~~EurosportInternational1.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/74042707?=.png" width="100" height="50">|~~EvenementsSports4KUHD.fr~~|fr||
 |<img src="https://iptv-epg.org/images/--Q-IH2PquNMoRQauap4qjY9RJc2fZPL1mugFbqPkq4aNykGIMVVMrY73qzIR9mMKIeXtBnM_WnZ8FU1H9rDWwxklUkhqd25UZghyoxu1Pw3RQ" width="100" height="50">|~~EnnaharTV.fr~~|fr||
 |<img src="https://proxies.antennereunion-production.eu-west-3.alphanetworks.tv/proxy/imgdata?type=100&objectId=69&languageId=fr" width="100" height="50">|ExoTV.fr|fr||
 |<img src="https://iptv-epg.org/images/HudspxgIW0XQ7aU-ahyPUmtB_wvZ_kLZMyy0SXo7HvxuAwD8d6Ab9vtdNWGwQGiMjJF8exxSUNzUBBw8R1-g2Cq-2sZ3LgOxIdKIn8UFlr1g" width="100" height="50">|~~FCNantes.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYXh9iY0Xbt-lY8J6SajBoJMrgCKkClrJJuFPiX8dV8Z3FAq8uvQCrJZ0gM9g&s" width="100" height="50">|ElleGirl.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1114/canal-ouah/CHN43FB/CHN43FB_1114_20240716-nqxZ?=.png" width="100" height="50">|Eurosport36018.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1114/canal-ouah/CHN43FB/CHN43FB_1114_20240716-nqxZ?=.png" width="100" height="50">|~~Eurosport36018.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1173/canal-ouah/CHN43FB/CHN43FB_1173_20251210-Vb4L?=.png" width="100" height="50">|Europe1TV.fr|fr||
 |<img src="https://iptv-epg.org/images/iNHOOGwbIwM-UI_LOUKiQsBEJKzCYl-er6SSO7NlKTmmQlRvBD_eMCGXlQTKabneR1HUP3eJuVaYN6xu39aZTFcd70I6T2MGJ4-nG2BEQbFnbg" width="100" height="50">|FashionTV.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/638/canal-ouah/CHN43FB/CHN43FB_638_20220110?=.png" width="100" height="50">|Eurosport3604.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~196acf0142c66a68.png/480x480/quality/100/eurosport-2.png" width="100" height="50">|Eurosport2.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1115/canal-ouah/CHN43FB/CHN43FB_1115_20240716-D8vX?=.png" width="100" height="50">|Eurosport36019.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1115/canal-ouah/CHN43FB/CHN43FB_1115_20240716-D8vX?=.png" width="100" height="50">|~~Eurosport36019.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1112/canal-ouah/CHN43FB/CHN43FB_1112_20240716-lUDu?=.png" width="100" height="50">|Eurosport36016.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1111/canal-ouah/CHN43FB/CHN43FB_1111_20240716-3r9K?=.png" width="100" height="50">|Eurosport36015.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1110/canal-ouah/CHN43FB/CHN43FB_1110_20240716-f6IO?=.png" width="100" height="50">|Eurosport36014.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1109/canal-ouah/CHN43FB/CHN43FB_1109_20240716-fSFm?=.png" width="100" height="50">|Eurosport36013.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1109/canal-ouah/CHN43FB/CHN43FB_1109_20240716-fSFm?=.png" width="100" height="50">|~~Eurosport36013.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/636/canal-ouah/CHN43FB/CHN43FB_636_20220110?=.png" width="100" height="50">|Eurosport3602.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1116/canal-ouah/CHN43FB/CHN43FB_1116_20240716-hsgw?=.png" width="100" height="50">|Eurosport36020.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1117/canal-ouah/CHN43FB/CHN43FB_1117_20240716-rb-2?=.png" width="100" height="50">|Eurosport36021.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1118/canal-ouah/CHN43FB/CHN43FB_1118_20240716-yywV?=.png" width="100" height="50">|Eurosport36022.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1119/canal-ouah/CHN43FB/CHN43FB_1119_20240716-FnEO?=.png" width="100" height="50">|Eurosport36023.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1120/canal-ouah/CHN43FB/CHN43FB_1120_20240716-6Qxy?=.png" width="100" height="50">|Eurosport36024.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1121/canal-ouah/CHN43FB/CHN43FB_1121_20240716--qBr?=.png" width="100" height="50">|Eurosport36025.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1122/canal-ouah/CHN43FB/CHN43FB_1122_20240716-_IFA?=.png" width="100" height="50">|Eurosport36026.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1123/canal-ouah/CHN43FB/CHN43FB_1123_20240716-uSCT?=.png" width="100" height="50">|Eurosport36027.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1124/canal-ouah/CHN43FB/CHN43FB_1124_20240716-wJaD?=.png" width="100" height="50">|Eurosport36028.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1117/canal-ouah/CHN43FB/CHN43FB_1117_20240716-rb-2?=.png" width="100" height="50">|~~Eurosport36021.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1118/canal-ouah/CHN43FB/CHN43FB_1118_20240716-yywV?=.png" width="100" height="50">|~~Eurosport36022.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1119/canal-ouah/CHN43FB/CHN43FB_1119_20240716-FnEO?=.png" width="100" height="50">|~~Eurosport36023.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1120/canal-ouah/CHN43FB/CHN43FB_1120_20240716-6Qxy?=.png" width="100" height="50">|~~Eurosport36024.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1121/canal-ouah/CHN43FB/CHN43FB_1121_20240716--qBr?=.png" width="100" height="50">|~~Eurosport36025.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1122/canal-ouah/CHN43FB/CHN43FB_1122_20240716-_IFA?=.png" width="100" height="50">|~~Eurosport36026.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1123/canal-ouah/CHN43FB/CHN43FB_1123_20240716-uSCT?=.png" width="100" height="50">|~~Eurosport36027.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1124/canal-ouah/CHN43FB/CHN43FB_1124_20240716-wJaD?=.png" width="100" height="50">|~~Eurosport36028.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1125/canal-ouah/CHN43FB/CHN43FB_1125_20240716-K5nb?=.png" width="100" height="50">|Eurosport36029.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/637/canal-ouah/CHN43FB/CHN43FB_637_20220110?=.png" width="100" height="50">|Eurosport3603.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1126/canal-ouah/CHN43FB/CHN43FB_1126_20240716-uog7?=.png" width="100" height="50">|Eurosport36030.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1127/canal-ouah/CHN43FB/CHN43FB_1127_20240716-aJ7F?=.png" width="100" height="50">|Eurosport36031.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1108/canal-ouah/CHN43FB/CHN43FB_1108_20240716-n2Ka?=.png" width="100" height="50">|Eurosport36012.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1107/canal-ouah/CHN43FB/CHN43FB_1107_20240716-EUam?=.png" width="100" height="50">|Eurosport36011.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1126/canal-ouah/CHN43FB/CHN43FB_1126_20240716-uog7?=.png" width="100" height="50">|~~Eurosport36030.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1127/canal-ouah/CHN43FB/CHN43FB_1127_20240716-aJ7F?=.png" width="100" height="50">|~~Eurosport36031.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1108/canal-ouah/CHN43FB/CHN43FB_1108_20240716-n2Ka?=.png" width="100" height="50">|~~Eurosport36012.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1107/canal-ouah/CHN43FB/CHN43FB_1107_20240716-EUam?=.png" width="100" height="50">|~~Eurosport36011.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1106/canal-ouah/CHN43FB/CHN43FB_1106_07162024-6UID?=.png" width="100" height="50">|Eurosport36010.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~a7f082fc81cbba07.png/480x480/quality/100/france-3-pays-de-la-loire.png" width="100" height="50">|France3PaysDeLaLoire.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1128/canal-ouah/CHN43FB/CHN43FB_1128_20240716-W6KX?=.png" width="100" height="50">|Eurosport36032.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/635/canal-ouah/CHN43FB/CHN43FB_635_20220110?=.png" width="100" height="50">|Eurosport3601.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1128/canal-ouah/CHN43FB/CHN43FB_1128_20240716-W6KX?=.png" width="100" height="50">|~~Eurosport36032.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/635/canal-ouah/CHN43FB/CHN43FB_635_20220110?=.png" width="100" height="50">|~~Eurosport3601.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~277882f801bd3f7b.png/480x480/quality/100/eurosport-1.png" width="100" height="50">|Eurosport1.fr|fr||
 |<img src="" width="100" height="50">|~~FightSports.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1113/canal-ouah/CHN43FB/CHN43FB_1113_20240716-Pe37?=.png" width="100" height="50">|Eurosport36017.fr|fr||
@@ -1327,7 +1327,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1242_1.png" width="100" height="50">|CartoonNetworkAr.qa|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1327_1.png" width="100" height="50">|beINSeries1.qa|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1309_1.png" width="100" height="50">|Drama.qa|qa||
-|<img src="https://media0110.elcinema.com/tvguide/1330_1.png" width="100" height="50">|staraction.qa|qa||
+|<img src="https://media0110.elcinema.com/tvguide/1330_1.png" width="100" height="50">|~~staraction.qa~~|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1328_1.png" width="100" height="50">|beINSeries2.qa|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1323_1.png" width="100" height="50">|FOXMoviesAction.qa|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1325_1.png" width="100" height="50">|beINMovies4.qa|qa||
@@ -1361,18 +1361,18 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1130_1.png" width="100" height="50">|MBCAction.sa|sa||
 |<img src="https://media0110.elcinema.com/tvguide/1130_1.png" width="100" height="50">|MBCActionEn.sa|sa||
 |<img src="https://media0110.elcinema.com/tvguide/1259_1.png" width="100" height="50">|MBCBollywood.sa|sa||
-|<img src="https://media0110.elcinema.com/tvguide/1212_1.png" width="100" height="50">|StarMovies.sa|sa||
-|<img src="https://media0110.elcinema.com/tvguide/1329_1.png" width="100" height="50">|StarWorld.sa|sa||
+|<img src="https://media0110.elcinema.com/tvguide/1212_1.png" width="100" height="50">|~~StarMovies.sa~~|sa||
+|<img src="https://media0110.elcinema.com/tvguide/1329_1.png" width="100" height="50">|~~StarWorld.sa~~|sa||
 |<img src="https://media0110.elcinema.com/tvguide/1259_1.png" width="100" height="50">|MBCBollywoodEn.sa|sa||
-|<img src="https://media0110.elcinema.com/tvguide/1317_1.png" width="100" height="50">|OmanTV.sa|sa||
+|<img src="https://media0110.elcinema.com/tvguide/1317_1.png" width="100" height="50">|~~OmanTV.sa~~|sa||
 |<img src="https://media0110.elcinema.com/tvguide/1129_1.png" width="100" height="50">|MBC4.sa|sa||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180122/canal-ouah/CHN43FB/2STV_myCANAL_640x480?=.png" width="100" height="50">|2STV.sn|sn||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180377/canal-ouah/CHN43FB/SENTV_640x480-J11I?=.png" width="100" height="50">|SENTV.sn|sn||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180076/canal-ouah/CHN43FB/RTS1_myCANAL_640x480?=.png" width="100" height="50">|RTS.sn|sn||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180666/canal-ouah/CHN43FB/RTS2_myCANAL_640x480-0?=.png" width="100" height="50">|RTS2.sn|sn||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180666/canal-ouah/CHN43FB/RTS2_myCANAL_640x480-0?=.png" width="100" height="50">|~~RTS2.sn~~|sn||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180572/canal-ouah/CHN43FB/WALFTV_myCANAL_640x480?=.png" width="100" height="50">|WALFTV.sn|sn||
-|<img src="https://media0110.elcinema.com/tvguide/1308_1.png" width="100" height="50">|Tunisia1.tn|tn||
-|<img src="https://media0110.elcinema.com/tvguide/1334_1.png" width="100" height="50">|Tunisia2.tn|tn||
+|<img src="https://media0110.elcinema.com/tvguide/1308_1.png" width="100" height="50">|~~Tunisia1.tn~~|tn||
+|<img src="https://media0110.elcinema.com/tvguide/1334_1.png" width="100" height="50">|~~Tunisia2.tn~~|tn||
 |<img src="" width="100" height="50">|Channel4.uk|uk||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/CGTN_Documentary_color.png" width="100" height="50">|CGTNDocumentary.uk|uk||
 |<img src="https://focus.telerama.fr/500x500/0000/00/01/clear-410.png" width="100" height="50">|BloombergUKEurope.uk|uk||
