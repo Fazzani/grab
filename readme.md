@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1365&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=58.75%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=57.95%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -43,7 +43,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1101_1.png" width="100" height="50">|~~Aloula~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1382_1.png" width="100" height="50">|~~Alaraby TV 2~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1339_1.png" width="100" height="50">|~~AlSaeedah~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|MBC Egypt|||
+|<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|~~MBC Egypt~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1177_1.png" width="100" height="50">|~~Sama Dubai~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1334_1.png" width="100" height="50">|~~Watania 2~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1308_1.png" width="100" height="50">|~~Watania1~~|||
@@ -59,19 +59,19 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1341_1.png" width="100" height="50">|~~LBC~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1257_1.png" width="100" height="50">|~~OSN TV Comedy~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1395_1.png" width="100" height="50">|~~OSN TV Crime~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1211_1.png" width="100" height="50">|OSN TV Movies Action|||
+|<img src="https://media0110.elcinema.com/tvguide/1211_1.png" width="100" height="50">|~~OSN TV Movies Action~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1327_1.png" width="100" height="50">|~~BeIn Series HD 1~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1392_1.png" width="100" height="50">|~~OSN TV Movies Family~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1391_1.png" width="100" height="50">|OSN TV Movies Hollywood|||
-|<img src="https://media0110.elcinema.com/tvguide/1213_1.png" width="100" height="50">|OSN TV Movies Premiere|||
+|<img src="https://media0110.elcinema.com/tvguide/1391_1.png" width="100" height="50">|~~OSN TV Movies Hollywood~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1213_1.png" width="100" height="50">|~~OSN TV Movies Premiere~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1328_1.png" width="100" height="50">|~~BeIn Series HD 2~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1393_1.png" width="100" height="50">|~~OSN TV One~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1313_1.png" width="100" height="50">|~~LTV~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1322_1.png" width="100" height="50">|BEIN MOVIES PREMIERE|||
+|<img src="https://media0110.elcinema.com/tvguide/1322_1.png" width="100" height="50">|~~BEIN MOVIES PREMIERE~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1325_1.png" width="100" height="50">|~~BEIN MOVIES FAMILY~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1324_1.png" width="100" height="50">|BEIN MOVIES DRAMA|||
+|<img src="https://media0110.elcinema.com/tvguide/1324_1.png" width="100" height="50">|~~BEIN MOVIES DRAMA~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1323_1.png" width="100" height="50">|~~BEIN MOVIES ACTION~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1367_1.png" width="100" height="50">|Utv|||
+|<img src="https://media0110.elcinema.com/tvguide/1367_1.png" width="100" height="50">|~~Utv~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1394_1.png" width="100" height="50">|~~OSN TV Showcase~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1242_1.png" width="100" height="50">|~~Network Arabic~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1390_1.png" width="100" height="50">|~~OSN TV Yahala Bil Arabi~~|||
@@ -79,7 +79,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1304_1.png" width="100" height="50">|~~Nessma~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1246_1.png" width="100" height="50">|~~LDC~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1366_1.png" width="100" height="50">|~~Thikrayat Tv~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1176_1.png" width="100" height="50">|Cima|||
+|<img src="https://media0110.elcinema.com/tvguide/1176_1.png" width="100" height="50">|~~Cima~~|||
 |<img src="" width="100" height="50">|~~B0DBD19A-9F44-4197-BD09-2B6A5F315F3B~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1317_1.png" width="100" height="50">|~~Oman~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1203_1.png" width="100" height="50">|~~ON E~~|||
@@ -89,35 +89,35 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1329_1.png" width="100" height="50">|~~Star World~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1223_1.png" width="100" height="50">|~~Al Nahar Drama~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1352_1.png" width="100" height="50">|~~Saudiya TV~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1174_1.png" width="100" height="50">|Al Kahera Wal Nas TV|||
-|<img src="https://media0110.elcinema.com/tvguide/1289_1.png" width="100" height="50">|Rotana Cinema|||
+|<img src="https://media0110.elcinema.com/tvguide/1174_1.png" width="100" height="50">|~~Al Kahera Wal Nas TV~~|||
+|<img src="https://media0110.elcinema.com/tvguide/1289_1.png" width="100" height="50">|~~Rotana Cinema~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1204_1.png" width="100" height="50">|~~iFILM TV~~|||
 |<img src="" width="100" height="50">|51D28C47-7B79-4007-81A3-BFDF9BC65A3B|||
 |<img src="" width="100" height="50">|5C08D9D3-C713-4F1F-947E-87C761428B9B|||
 |<img src="https://media0110.elcinema.com/tvguide/1130_1.png" width="100" height="50">|~~MBC Action~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1127_1.png" width="100" height="50">|~~MBC~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1401_1.png" width="100" height="50">|~~Masah~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|MBC 2|||
+|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|~~MBC 2~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1336_1.png" width="100" height="50">|~~Maspero Zaman~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1354_1.png" width="100" height="50">|~~MBC 5~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1129_1.png" width="100" height="50">|~~MBC 4~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1148_1.png" width="100" height="50">|Rotana Cinema Masr|||
+|<img src="https://media0110.elcinema.com/tvguide/1148_1.png" width="100" height="50">|~~Rotana Cinema Masr~~|||
 |<img src="" width="100" height="50">|CDF1A4C8-26DD-4C33-A239-F729A3B09295|||
 |<img src="" width="100" height="50">|9B969275-E59C-4DD1-8FCA-8B01EAE04909|||
 |<img src="" width="100" height="50">|9ABD32F9-C6D9-4DD5-B936-2C7E6546292E|||
 |<img src="" width="100" height="50">|93000494-0DF8-4107-AF0E-1C99D3DBB2EC|||
-|<img src="https://media0110.elcinema.com/tvguide/1145_1.png" width="100" height="50">|Mehwar|||
+|<img src="https://media0110.elcinema.com/tvguide/1145_1.png" width="100" height="50">|~~Mehwar~~|||
 |<img src="" width="100" height="50">|8C1EC4FC-35E6-4866-A75D-37FCFAE18839|||
 |<img src="https://media0110.elcinema.com/tvguide/1252_1.png" width="100" height="50">|~~Al Kahera Wal Nas TV 2~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1199_1.png" width="100" height="50">|~~CBC Drama~~|||
 |<img src="" width="100" height="50">|846C79D6-18F8-4A4D-ACFA-2C18DCCB6398|||
 |<img src="https://media0110.elcinema.com/tvguide/1374_1.png" width="100" height="50">|~~Hadhramaut TV~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1198_1.png" width="100" height="50">|CBC|||
+|<img src="https://media0110.elcinema.com/tvguide/1198_1.png" width="100" height="50">|~~CBC~~|||
 |<img src="" width="100" height="50">|CD634732-20D1-4137-94E7-939DE93D056D|||
 |<img src="https://media0110.elcinema.com/tvguide/1241_1.png" width="100" height="50">|~~MBC 3~~|||
 |<img src="" width="100" height="50">|~~42680C3C-580F-43DA-BDD8-02651BD10F32~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|~~Nile Life~~|||
-|<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|Rotana Comedy|||
+|<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|~~Rotana Comedy~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1216_1.png" width="100" height="50">|~~Al Jadeed TV~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1264_1.png" width="100" height="50">|~~Al Dafrah~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1312_1.png" width="100" height="50">|~~Al Aoula Morocco~~|||
@@ -129,7 +129,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1371_1.png" width="100" height="50">|~~Mix Bel Araby~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1261_1.png" width="100" height="50">|~~Zee alwan~~|||
 |<img src="" width="100" height="50">|1752F091-A114-4629-BED4-46E0BB488A24|||
-|<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|Rotana Classic|||
+|<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|~~Rotana Classic~~|||
 |<img src="https://media0110.elcinema.com/tvguide/1136_1.png" width="100" height="50">|~~Abu Dhabi TV~~|||
 |<img src="" width="100" height="50">|~~2BF668DF-1B76-4199-88CE-8691FD86AD8C~~|||
 |<img src="https://iptv-epg.org/images/H9jHH7z-fT9k3tXqejNq0Jau97aD0ZNNnKVutcIwkWaggty6u-a5fCjypQSsigpt-wU-tvPmqExLParBrxeRuT9dD1QWWkoeJHwU24pRiMF72twR" width="100" height="50">|FranceTVSeries|||
@@ -151,19 +151,19 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1241_1.png" width="100" height="50">|~~MBC3Ar.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1241_1.png" width="100" height="50">|~~MBC3En.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1131_1.png" width="100" height="50">|~~MBCDramaPlus.ae~~|ae||
-|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|MBC2En.ae|ae||
+|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|~~MBC2En.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1127_1.png" width="100" height="50">|~~MBC1En.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1132_1.png" width="100" height="50">|~~MBCMax.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1135_1.png" width="100" height="50">|~~AlEmarat.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1132_1.png" width="100" height="50">|~~MBCMaxEn.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1169_1.png" width="100" height="50">|~~DubaiTV.ae~~|ae||
-|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|MBC2.ae|ae||
+|<img src="https://media0110.elcinema.com/tvguide/1128_1.png" width="100" height="50">|~~MBC2.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1136_1.png" width="100" height="50">|~~AbuDhabi.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1127_1.png" width="100" height="50">|~~MBC1.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1177_1.png" width="100" height="50">|~~SamaDubai.ae~~|ae||
 |<img src="https://media0110.elcinema.com/tvguide/1354_1.png" width="100" height="50">|~~MBC5.ae~~|ae||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180010/canal-ouah/CHN43FB/CRTV_myCANAL_640x480?=.png" width="100" height="50">|CRTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180689/canal-ouah/CHN43FB/FBNOV" width="100" height="50">|~~NovelasTVIvoire.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180689/canal-ouah/CHN43FB/FBNOV" width="100" height="50">|NovelasTVIvoire.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180069/canal-ouah/CHN43FB/ORTM1_myCANAL_640x480?=.png" width="100" height="50">|ORTM.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180403/canal-ouah/CHN43FB/CANALFAMILY_640x480-Copie-bGbx?=.png" width="100" height="50">|~~CanalPlusFamilyOuest.af~~|af||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/TV_Congo_color.png" width="100" height="50">|TVCongo.af|af||
@@ -174,8 +174,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180302/canal-ouah/CHN43FB/CANALMAGIC_640x480AFRIQUE-IjDz?=.png" width="100" height="50">|~~CanalPlusEllesCentre.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180546/canal-ouah/CHN43FB/C3BENIN_myCANAL_640x480-Copie?=.png" width="100" height="50">|Canal3Benin.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180323/canal-ouah/CHN43FB/LMTV_myCANAL_640x480?=.png" width="100" height="50">|Lmtv.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180795/canal-ouah/CHN43FB/CANAL3BURKINA_myCANAL_640x480?=.png" width="100" height="50">|~~Canal3Burkina.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180931/canal-ouah/CHN43FB/LUDIKIDS_myCANAL_640x480?=.png" width="100" height="50">|LudikidsOi.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180795/canal-ouah/CHN43FB/CANAL3BURKINA_myCANAL_640x480?=.png" width="100" height="50">|Canal3Burkina.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180931/canal-ouah/CHN43FB/LUDIKIDS_myCANAL_640x480?=.png" width="100" height="50">|~~LudikidsOi.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180626/canal-ouah/CHN43FB/CANALACTION_640x480-Copie-dxUS?=.png" width="100" height="50">|CanalPlusActionCentre.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180600/canal-ouah/CHN43FB/NOLLYWOODTVEPIC_POURFONDBLANC_640x480?=.png" width="100" height="50">|~~NollywoodEpic.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180645/canal-ouah/CHN43FB/CANALACTION_640x480-Copie-465H?=.png" width="100" height="50">|~~CanalPlusActionOuest.af~~|af||
@@ -183,7 +183,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180125/canal-ouah/CHN43FB/CANALCINEMA_640x480-Copie-0kd0?=.png" width="100" height="50">|~~CanalPlusCinemaCentre.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160195/canal-ouah/CHN43FB/ORTC_myCANAL_640x480?=.png" width="100" height="50">|~~ORTC.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180144/canal-ouah/CHN43FB/CANALFAMILY_640x480-Copie-h7xN?=.png" width="100" height="50">|~~CanalPlusFamilyCentre.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180326/canal-ouah/CHN43FB/TV10RWANDA_myCANAL_640x480?=.png" width="100" height="50">|~~TV10.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180326/canal-ouah/CHN43FB/TV10RWANDA_myCANAL_640x480?=.png" width="100" height="50">|TV10.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180627/canal-ouah/CHN43FB/MISHAPIVOICETV_myCANAL_640x480?=.png" width="100" height="50">|~~Mishapi.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180397/canal-ouah/CHN43FB/ORTM2_myCANAL_640x480?=.png" width="100" height="50">|ORTM2.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180380/canal-ouah/CHN43FB/DIGITALCONGO_myCANAL_640x480?=.png" width="100" height="50">|DigitalCongo.af|af||
@@ -198,13 +198,13 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="http://cdn.startimestv.com/static/files/console/bb61d558-adab-45ed-86c8-4cdf317792a4.png?l=320" width="100" height="50">|PassionNovelas.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180778/canal-ouah/CHN43FB/RENOUVEAUTV_myCANAL_640x480?=.png" width="100" height="50">|~~RenouveauTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180664/canal-ouah/CHN43FB/SAVANETV_myCANAL_640x480?=.png" width="100" height="50">|SavaneTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180208/canal-ouah/CHN43FB/RTNC_POURFB_640x480-KFoj?=.png" width="100" height="50">|~~RTNC.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180208/canal-ouah/CHN43FB/RTNC_POURFB_640x480-KFoj?=.png" width="100" height="50">|RTNC.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180064/canal-ouah/CHN43FB/HOREBTV_myCANAL_640x480?=.png" width="100" height="50">|~~HorebTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180061/canal-ouah/CHN43FB/HOPETV_myCANAL_640x480" width="100" height="50">|~~HopeTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180017/canal-ouah/CHN43FB/RTG2GUINEE_640x480-Copie-lVsu?=.png" width="100" height="50">|RTG2.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180202/canal-ouah/CHN43FB/RTGGUINEE_640x480-Copie-7qBj?=.png" width="100" height="50">|RTG.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/50513/CHN43FB/rtb.jpg?=.png" width="100" height="50">|RTB.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180367/canal-ouah/CHN43FB/myCANAL_GULLIAFRICA_640x480?=.png" width="100" height="50">|GulliAfrica.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180367/canal-ouah/CHN43FB/myCANAL_GULLIAFRICA_640x480?=.png" width="100" height="50">|~~GulliAfrica.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180398/canal-ouah/CHN43FB/EVASIONGUINEE_myCANAL_640x480?=.png" width="100" height="50">|~~EvasionTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180752/canal-ouah/CHN43FB/GENESISTV_POURFB_myCANAL_640x480" width="100" height="50">|~~GenesisTV.af~~|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180830/canal-ouah/CHN43FB/GABONCULTURE_myCANAL_640x480?=.png" width="100" height="50">|GabonCulture.af|af||
@@ -232,13 +232,13 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180669/canal-ouah/CHN43FB/CHERIFLATV_myCANAL_640x480?=.png" width="100" height="50">|CheriflaTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180710/canal-ouah/CHN43FB/SUNUYEUF640x480?=.png" width="100" height="50">|SunuYeuf.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/180926/canal-ouah/CHN43FB/SUNNATV_myCANAL_640x480" width="100" height="50">|~~SunnaTV.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180828/canal-ouah/CHN43FB/SUDPREMIERE_myCANAL_640x480?=.png" width="100" height="50">|~~Sud1ere.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180828/canal-ouah/CHN43FB/SUDPREMIERE_myCANAL_640x480?=.png" width="100" height="50">|Sud1ere.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180404/canal-ouah/CHN43FB/ONETV_TOGO_myCANAL_640x480?=.png" width="100" height="50">|OneTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180640/canal-ouah/CHN43FB/KALACTV_myCANAL_640x480?=.png" width="100" height="50">|KalacTV.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180602/canal-ouah/CHN43FB/CISTV_myCANAL_640x480?=.png" width="100" height="50">|~~CisTV.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180602/canal-ouah/CHN43FB/CISTV_myCANAL_640x480?=.png" width="100" height="50">|CisTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180311/canal-ouah/CHN43FB/PASSIONBOLLYWOOD_640x480-Copie-EFiz?=.png" width="100" height="50">|PASSIONBOLLYWOOD.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180976/canal-ouah/CHN43FB/SOSDOCTEURTV_myCANAL_640x480?=.png" width="100" height="50">|~~SosDocteurTV.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180393/canal-ouah/CHN43FB/CANALSPORT4_640x480-Copie-h9hW?=.png" width="100" height="50">|~~CanalPlusSport4.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180393/canal-ouah/CHN43FB/CANALSPORT4_640x480-Copie-h9hW?=.png" width="100" height="50">|CanalPlusSport4.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180275/canal-ouah/CHN43FB/TELE_TCHAD_myCANAL_640x480?=.png" width="100" height="50">|TVTchad.af|af||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal2_color.png" width="100" height="50">|Canal2International.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180643/canal-ouah/CHN43FB/NIETA_TV_myCANAL_640x480?=.png" width="100" height="50">|NietaTV.af|af||
@@ -249,8 +249,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media.umbraco.io/trace-backoffice/su4mcbo3/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-mboa-cameroon_1200x800_v1.jpg" width="100" height="50">|TraceMboa.af|af||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~6a91062160bc2fc1.png/480x480/quality/100/africa-24.png" width="100" height="50">|Africa24.af|af||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NCI100x100couleurNCI.png" width="100" height="50">|NCI.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180166/canal-ouah/CHN43FB/AFRICABLE_myCANAL_640x480?=.png" width="100" height="50">|~~Africable.af~~|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180193/canal-ouah/CHN43FB/VOXAFRICAPOURFB_myCANAL_640x480?=.png" width="100" height="50">|~~VoxAfrica.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180166/canal-ouah/CHN43FB/AFRICABLE_myCANAL_640x480?=.png" width="100" height="50">|Africable.af|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180193/canal-ouah/CHN43FB/VOXAFRICAPOURFB_myCANAL_640x480?=.png" width="100" height="50">|VoxAfrica.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180959/canal-ouah/CHN43FB/NATHAN_myCANAL_640x480?=.png" width="100" height="50">|NathanPlus.af|af||
 |<img src="http://cdn.startimestv.com/static/image/product/10616362_1471933426390811_2838520457749399231_n.jpg" width="100" height="50">|Arewa24.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180272/canal-ouah/CHN43FB/TVT_myCANAL_640x480?=.png" width="100" height="50">|~~TVTogo.af~~|af||
@@ -483,15 +483,15 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLp_ovaB0i2kUntwGaP0rfPtsV51Z8PFCLAMi-31uYoObpME5IzcqD0s6HuQ&amp;s" width="100" height="50">|PRO7.de|de||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~2824e5526cfeda6d.png/480x480/quality/100/swr.png" width="100" height="50">|SWR.de|de||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/KABEL_EINS_color.png" width="100" height="50">|KabelEins.de|de||
-|<img src="https://media0110.elcinema.com/tvguide/1289_1.png" width="100" height="50">|RotanaCinema.eg|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|RotanaClassic.eg|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|MBCEgyptAr.eg|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1198_1.png" width="100" height="50">|CBC.eg|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1289_1.png" width="100" height="50">|~~RotanaCinema.eg~~|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1217_1.png" width="100" height="50">|~~RotanaClassic.eg~~|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1239_1.png" width="100" height="50">|~~MBCEgyptAr.eg~~|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1198_1.png" width="100" height="50">|~~CBC.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1193_1.png" width="100" height="50">|~~AlNaharOne.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|~~MBCMasr2En.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1252_1.png" width="100" height="50">|~~AlKaheraWalNas.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1159_1.png" width="100" height="50">|~~NileLife.eg~~|eg||
-|<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|RotanaAflam.eg|eg||
+|<img src="https://media0110.elcinema.com/tvguide/1358_1.png" width="100" height="50">|~~RotanaAflam.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1278_1.png" width="100" height="50">|~~MbcMasr2.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1156_1.png" width="100" height="50">|~~NileDrama.eg~~|eg||
 |<img src="https://media0110.elcinema.com/tvguide/1149_1.png" width="100" height="50">|~~RotanaKhalijiah.eg~~|eg||
@@ -583,8 +583,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/dah57WCIc2iSq0twPbu07hA2JpsQZS1Mce0Ibzz8edEd_M9tQNS_f6I4oM9nSvdsn9h2pDu0CtQMipx2IgguctPnuUYQ76L4mLASBIEhD8w" width="100" height="50">|TVTours.fr|fr||
 |<img src="https://iptv-epg.org/images/_OVrg9-odJxoqDRxmBTHHKEncrIPa96kcVZioZD2tYJxd5pqSwHUuqLbPvXo_ZvT6RukAGzHoGiTeVgVOBujOocQ38DInIx_3mir_oLfBZgv" width="100" height="50">|TVVendee.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~4f89934309c38843.png/480x480/quality/100/tntv-france.png" width="100" height="50">|TahitiNuiTV.fr|fr||
-|<img src="https://upload.wikimedia.org/wikipedia/fr/2/20/T%C3%A9b%C3%A9Sud_logo_2013.png" width="100" height="50">|~~TebeSud.fr~~|fr||
-|<img src="https://www.programme-tv.net/imgre/fit/~2~channel~1a03f02780399e00.png/480x480/quality/100/tebeo.png" width="100" height="50">|~~Tebeo.fr~~|fr||
+|<img src="https://upload.wikimedia.org/wikipedia/fr/2/20/T%C3%A9b%C3%A9Sud_logo_2013.png" width="100" height="50">|TebeSud.fr|fr||
+|<img src="https://www.programme-tv.net/imgre/fit/~2~channel~1a03f02780399e00.png/480x480/quality/100/tebeo.png" width="100" height="50">|Tebeo.fr|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/Tele_Bocal_color.png" width="100" height="50">|TeleBocal.fr|fr||
 |<img src="https://iptv-epg.org/images/P3AChyCFZkLfqNEh_nS2Oj0PgxKw3CVEeD1vUPfE6oAuj8Df23rkTkZNX5XntCoep2vzIzupAm4UjEvY47KsKkfzX5Q2bNy-SbrFW4EY-pb4LMmJrA" width="100" height="50">|~~TeleGrenoble.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~a9c6360b76772dd2.png/480x480/quality/100/tele-grenoble-isere.png" width="100" height="50">|TeleGrenobleIsere.fr|fr||
@@ -610,7 +610,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://static.wikia.nocookie.net/logopedia/images/3/3c/PITCHOUN_TV_2018.png" width="100" height="50">|TVPitchoun.fr|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/100x100tv2com.png" width="100" height="50">|TV2Com.fr|fr||
 |<img src="https://iptv-epg.org/images/EH4yfv--GxHolAyD_8U4OpMiulW70weftcHJU4iVqiIiuGh7oQwtPu79eDYDFnHgfU7Wb4D0t1ElbAspYwk_-EhxZllm0cIEexVTsTYbyaa4" width="100" height="50">|TV5Monde.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180105/canal-ouah/CHN43FB/TV5MONDEAFRIQUE_640x480-SLr8?=.png" width="100" height="50">|~~TV5MondeAfrique.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180105/canal-ouah/CHN43FB/TV5MONDEAFRIQUE_640x480-SLr8?=.png" width="100" height="50">|TV5MondeAfrique.fr|fr||
 |<img src="" width="100" height="50">|~~TV5MondeAmeriqueLatine.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIp5gn02MpoZFNnXjMbIY8RwgAw56wNab_U0Ci0T7uh0oD8kfMUkRQdo443WU&amp;s" width="100" height="50">|TV5MondeAsie.fr|fr||
 |<img src="" width="100" height="50">|TV5MondeEtatsUnis.fr|fr||
@@ -690,7 +690,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1102/canal-ouah/CHN43FB/CHN43FB_1102_20241115-fDKx?=.png" width="100" height="50">|ViaGrandParis.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~cd72a83bfe5b6ae7.png/480x480/quality/100/vosges-television.png" width="100" height="50">|VosgesTV.fr|fr||
 |<img src="https://iptv-epg.org/images/MX5vLxqvk0bGKj2j6qW9hKWnQgOclNzp1z0IoqpQGgIq_iJqXhhtB_agN1SjyCh0Tva0AgAMnO98NGut-vz9zeCN4dAAnP9vDJG6Jg" width="100" height="50">|~~Vox.fr~~|fr||
-|<img src="https://iptv-epg.org/images/V45Kuo6mMT5C0xSLQzUAtNaiRI407WPCTeiGyFEk0u8XGpB3WtZDwvZA4K-zd6LQmJFIzybLU7SEDb3D-G_2dOy-xUFet24NDUp_2f5DOK8vXg" width="100" height="50">|VoxAfrica.fr|fr||
+|<img src="https://iptv-epg.org/images/V45Kuo6mMT5C0xSLQzUAtNaiRI407WPCTeiGyFEk0u8XGpB3WtZDwvZA4K-zd6LQmJFIzybLU7SEDb3D-G_2dOy-xUFet24NDUp_2f5DOK8vXg" width="100" height="50">|~~VoxAfrica.fr~~|fr||
 |<img src="https://iptv-epg.org/images/Cy_J_Ohe7y8gmhtYehOPUqGiR1awmWi_xVpDFiyMblUyr9U8d8v9JPhCXaEpCa2I3xelvkkThTxzlQAeeuS8-xjBMRq0bElchI4T" width="100" height="50">|W9.fr|fr||
 |<img src="https://iptv-epg.org/images/tr_z44yvpmrQhJrIPTYl2UVapn9S6iKeKYegtzyBBagwCoDVlAL-UkDW-4XBr8acvQAfFgVeS_H2c5MI9WSJBz0hVt-Dcjss90bnXb-DQVo" width="100" height="50">|WANTZTV.fr|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQytdEW8hexcyLQuA5JkBO4_aZBs3_JPI9uK1aYWtmJuf-xA8WN9v8_VJsoTw&amp;s" width="100" height="50">|~~VH1.fr~~|fr||
@@ -836,7 +836,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1139/canal-ouah/CHN43FB/CHN43FB_1139_20240910-2Z2M?=.png" width="100" height="50">|~~CanalPlusLive5.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1140/canal-ouah/CHN43FB/CHN43FB_1140_20240910-9Csx?=.png" width="100" height="50">|~~CanalPlusLive6.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1141/canal-ouah/CHN43FB/CHN43FB_1141_20240910-56u_?=.png" width="100" height="50">|CanalPlusLive7.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1142/canal-ouah/CHN43FB/CHN43FB_1142_20240910-kFEr?=.png" width="100" height="50">|~~CanalPlusLive8.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1142/canal-ouah/CHN43FB/CHN43FB_1142_20240910-kFEr?=.png" width="100" height="50">|CanalPlusLive8.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1143/canal-ouah/CHN43FB/CHN43FB_1143_20240910-vvez?=.png" width="100" height="50">|~~CanalPlusLive9.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~6f1b7ba211ef9b56.png/480x480/quality/100/canal-premier-league.png" width="100" height="50">|CanalPlusPremierLeague.fr|fr||
 |<img src="https://focus.telerama.fr/500x500/0000/00/01/clear-1563.png" width="100" height="50">|CanalPlusSeries.fr|fr||
@@ -1108,7 +1108,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/XtlwtqgeuJ1pH2JDcNB0A35geuuUdzaTUW54AV_-Ern24mO5NYX6xeEDmFhNwsgy-KtAmS_1xIhYeo5e6QWlqbNT9VzkjcYiSHz3HlqJKI8" width="100" height="50">|France5.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~367eff2d23ab1357.png/480x480/quality/100/franceinfo.png" width="100" height="50">|FranceInfo.fr|fr||
 |<img src="https://iptv-epg.org/images/rPe86DE5HBUDyXJBnxh_BHK6MwlmvZRjPwdHUucnKT1N0EACA4VwgtOk6GoTxBrByg3zK86OIDSZR2rgIuK8R--47LCRpodxJYIhDTFEX00DSHOXQA" width="100" height="50">|FranceTVDocs.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1092/canal-ouah/CHN43FB/CHN43FB_1092_20260126-de3E?=.png" width="100" height="50">|~~FranceTVSeries.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1092/canal-ouah/CHN43FB/CHN43FB_1092_20260126-de3E?=.png" width="100" height="50">|FranceTVSeries.fr|fr||
 |<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC800001X0_20260310T031725SQUARE.png" width="100" height="50">|~~FrequenceNovelas.fr~~|fr||
 |<img src="" width="100" height="50">|FuelTV.fr|fr||
 |<img src="https://iptv-epg.org/images/yq0YwYqgrKFMUrwkf5LJdNAnG7rdenVFDjf-Lw108vAyqWGevwd7PcF8QAXaZl94SPeaIbOl3tSqohlMAj55xwZJ01K9923yE7gNKvpaRjg" width="100" height="50">|Gabon24.fr|fr||
@@ -1230,11 +1230,11 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1112/canal-ouah/CHN43FB/CHN43FB_1112_20240716-lUDu?=.png" width="100" height="50">|Eurosport36016.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1111/canal-ouah/CHN43FB/CHN43FB_1111_20240716-3r9K?=.png" width="100" height="50">|Eurosport36015.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1110/canal-ouah/CHN43FB/CHN43FB_1110_20240716-f6IO?=.png" width="100" height="50">|Eurosport36014.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1109/canal-ouah/CHN43FB/CHN43FB_1109_20240716-fSFm?=.png" width="100" height="50">|~~Eurosport36013.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1109/canal-ouah/CHN43FB/CHN43FB_1109_20240716-fSFm?=.png" width="100" height="50">|Eurosport36013.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/636/canal-ouah/CHN43FB/CHN43FB_636_20220110?=.png" width="100" height="50">|Eurosport3602.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1116/canal-ouah/CHN43FB/CHN43FB_1116_20240716-hsgw?=.png" width="100" height="50">|Eurosport36020.fr|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1117/canal-ouah/CHN43FB/CHN43FB_1117_20240716-rb-2?=.png" width="100" height="50">|~~Eurosport36021.fr~~|fr||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1118/canal-ouah/CHN43FB/CHN43FB_1118_20240716-yywV?=.png" width="100" height="50">|~~Eurosport36022.fr~~|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1117/canal-ouah/CHN43FB/CHN43FB_1117_20240716-rb-2?=.png" width="100" height="50">|Eurosport36021.fr|fr||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1118/canal-ouah/CHN43FB/CHN43FB_1118_20240716-yywV?=.png" width="100" height="50">|Eurosport36022.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1119/canal-ouah/CHN43FB/CHN43FB_1119_20240716-FnEO?=.png" width="100" height="50">|~~Eurosport36023.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1120/canal-ouah/CHN43FB/CHN43FB_1120_20240716-6Qxy?=.png" width="100" height="50">|~~Eurosport36024.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1121/canal-ouah/CHN43FB/CHN43FB_1121_20240716--qBr?=.png" width="100" height="50">|~~Eurosport36025.fr~~|fr||
@@ -1331,8 +1331,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media0110.elcinema.com/tvguide/1328_1.png" width="100" height="50">|~~beINSeries2.qa~~|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1323_1.png" width="100" height="50">|~~FOXMoviesAction.qa~~|qa||
 |<img src="https://media0110.elcinema.com/tvguide/1325_1.png" width="100" height="50">|~~beINMovies4.qa~~|qa||
-|<img src="https://media0110.elcinema.com/tvguide/1324_1.png" width="100" height="50">|beINMovies3.qa|qa||
-|<img src="https://media0110.elcinema.com/tvguide/1322_1.png" width="100" height="50">|beINMovies1.qa|qa||
+|<img src="https://media0110.elcinema.com/tvguide/1324_1.png" width="100" height="50">|~~beINMovies3.qa~~|qa||
+|<img src="https://media0110.elcinema.com/tvguide/1322_1.png" width="100" height="50">|~~beINMovies1.qa~~|qa||
 |<img src="https://i.imgur.com/UYSMao3.png" width="100" height="50">|beINSports3.qa@MENA|qa@MENA||
 |<img src="https://i.imgur.com/RLrMBlm.png" width="100" height="50">|beINSports.qa@MENA|qa@MENA||
 |<img src="https://i.imgur.com/Vtk2cGI.png" width="100" height="50">|beINSports1.qa@MENA|qa@MENA||
