@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1360&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=63.46%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=62.94%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -582,8 +582,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/dah57WCIc2iSq0twPbu07hA2JpsQZS1Mce0Ibzz8edEd_M9tQNS_f6I4oM9nSvdsn9h2pDu0CtQMipx2IgguctPnuUYQ76L4mLASBIEhD8w" width="100" height="50">|TVTours.fr|fr||
 |<img src="https://iptv-epg.org/images/_OVrg9-odJxoqDRxmBTHHKEncrIPa96kcVZioZD2tYJxd5pqSwHUuqLbPvXo_ZvT6RukAGzHoGiTeVgVOBujOocQ38DInIx_3mir_oLfBZgv" width="100" height="50">|TVVendee.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~4f89934309c38843.png/480x480/quality/100/tntv-france.png" width="100" height="50">|TahitiNuiTV.fr|fr||
-|<img src="https://upload.wikimedia.org/wikipedia/fr/2/20/T%C3%A9b%C3%A9Sud_logo_2013.png" width="100" height="50">|TebeSud.fr|fr||
-|<img src="https://www.programme-tv.net/imgre/fit/~2~channel~1a03f02780399e00.png/480x480/quality/100/tebeo.png" width="100" height="50">|Tebeo.fr|fr||
+|<img src="https://upload.wikimedia.org/wikipedia/fr/2/20/T%C3%A9b%C3%A9Sud_logo_2013.png" width="100" height="50">|~~TebeSud.fr~~|fr||
+|<img src="https://www.programme-tv.net/imgre/fit/~2~channel~1a03f02780399e00.png/480x480/quality/100/tebeo.png" width="100" height="50">|~~Tebeo.fr~~|fr||
 |<img src="https://static-cdn.tv.sfr.net/data/logos/tv_services/Tele_Bocal_color.png" width="100" height="50">|TeleBocal.fr|fr||
 |<img src="https://iptv-epg.org/images/P3AChyCFZkLfqNEh_nS2Oj0PgxKw3CVEeD1vUPfE6oAuj8Df23rkTkZNX5XntCoep2vzIzupAm4UjEvY47KsKkfzX5Q2bNy-SbrFW4EY-pb4LMmJrA" width="100" height="50">|~~TeleGrenoble.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~a9c6360b76772dd2.png/480x480/quality/100/tele-grenoble-isere.png" width="100" height="50">|TeleGrenobleIsere.fr|fr||
@@ -617,7 +617,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQblq2bYzk22pzh2Eb652NvyfwpDfXQp0k6b9YYytZSQyGbDXTSSxuHeQuNn9E&amp;s" width="100" height="50">|TV5MondeInfo.fr|fr||
 |<img src="" width="100" height="50">|~~TV5MondeMaghrebOrient.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIp5gn02MpoZFNnXjMbIY8RwgAw56wNab_U0Ci0T7uh0oD8kfMUkRQdo443WU&amp;s" width="100" height="50">|TV5MondePacifique.fr|fr||
-|<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800004EP_20251013T054046SQUARE.png" width="100" height="50">|TV5MondeVoyage.fr|fr||
+|<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800004EP_20251013T054046SQUARE.png" width="100" height="50">|~~TV5MondeVoyage.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5bBhY8llmKCpPQJDCta8lgkZdSxsWvEZA3V5qqLi8H1XqH0paQ6dVLfwgSjo&amp;s" width="100" height="50">|TV5Style.fr|fr||
 |<img src="https://freebox.cdn.scw.iliad.fr/large_top_sante_ea66c2d6c5.jpg" width="100" height="50">|TopSanteTV.fr|fr||
 |<img src="https://iptv-epg.org/images/rdz78GmrwOnWzPxZRihN5q2kO0avkIRuSCh9VMzEiQBf6LQgOFij26fpOkYFRr0LRioQ91FXwFcp-jYPEzd9hmb1AB5ocPZhly0f8Mo" width="100" height="50">|TV78.fr|fr||
@@ -798,8 +798,8 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/rSdkwc36etkpTQJTZbA7t1-XxmYUmbSf6StlaGFVCZ_zKvTnJpta5K1YMfGq3nu3QX-94rAlfsBdB31Cx3SWcYuQfw0YJ3iaYhwb9KeZwHGJjA" width="100" height="50">|SolMusica.fr|fr||
 |<img src="https://iptv-epg.org/images/4nxrEPtX9MxIZqw9JoCuj70kkd-Wi0d6gkec-9t2hHyYl5v5O_ruUQOI4LjlMHnwZRopXiVL7Cb4YvJKfO6AM7uHt3-sWNndqn7CEWEk" width="100" height="50">|Somos.fr|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~3356bba10e8643f4.png/480x480/quality/100/stingray-i-concerts.png" width="100" height="50">|StingrayiConcerts.fr|fr||
-|<img src="https://provider-static.plex.tv/epg/cms/production/5fb26f0a-864e-44da-99c0-dd5cccd2a417/FR_FAST_Plex_Faves_logo_dark.png" width="100" height="50">|SonyOneFavoris.fr|fr||
-|<img src="https://provider-static.plex.tv/epg/cms/production/fde6237a-3a8c-4d2a-b14f-ab390baeef69/FR_FAST_Plex_ComedyHits_logo_dark.png" width="100" height="50">|SonyOneHitsComedy.fr|fr||
+|<img src="https://provider-static.plex.tv/epg/cms/production/5fb26f0a-864e-44da-99c0-dd5cccd2a417/FR_FAST_Plex_Faves_logo_dark.png" width="100" height="50">|~~SonyOneFavoris.fr~~|fr||
+|<img src="https://provider-static.plex.tv/epg/cms/production/fde6237a-3a8c-4d2a-b14f-ab390baeef69/FR_FAST_Plex_ComedyHits_logo_dark.png" width="100" height="50">|~~SonyOneHitsComedy.fr~~|fr||
 |<img src="https://provider-static.plex.tv/epg/cms/production/5ed0013a-150b-42cf-8ea2-4a3369386946/FR_FAST_Plex_ComedyTV_logo_dark.png" width="100" height="50">|~~SonyOneSeriesComedy.fr~~|fr||
 |<img src="https://provider-static.plex.tv/epg/cms/production/f161e843-a9db-4a63-8058-2f46600f5ae7/FR_FAST_Plex_ThrillerTV_logo_dark.png" width="100" height="50">|~~SonyOneSeriesThriller.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnOTBqGzG7wD9tD1GZgvbRa1UWRgpTwzxlswxhK5PspNVtF139wxKdGV_mpE&amp;s" width="100" height="50">|~~SouvenirsFromEarth.fr~~|fr||
@@ -811,7 +811,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/b2WsPYz25vw56nm-17_7sDSLdJGqRbdmPnbi33poQKGhvhVZKWWIl0nYiqX8iAtHPYKrJsw9CNln8nF9f8OQiik4Wpnja_PDV24LdfkXmPnuYv8omQ" width="100" height="50">|~~StadeRennais.fr~~|fr||
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~116c4001c4dd0dd7.png/480x480/quality/100/stingray-classica.png" width="100" height="50">|StingrayClassica.fr|fr||
 |<img src="https://iptv-epg.org/images/_cXbVcdT3F6nkRwqzPo3emPsJs-bZwdiYsoXfP7QP1XL_9_ZTu8ozgFXkN3nSEQgZLwUSbRmrPH21OqHw7Bkl_aacqnkksFQWpKKYpSWH0apPRcY4MQ" width="100" height="50">|StingrayDjazz.fr|fr||
-|<img src="https://provider-static.plex.tv/epg/cms/production/a3ead00d-7fdc-4f0f-a531-1cc3af6863c5/FR_FAST_Plex_ActionHits_logo_dark.png" width="100" height="50">|SonyOneHitsAction.fr|fr||
+|<img src="https://provider-static.plex.tv/epg/cms/production/a3ead00d-7fdc-4f0f-a531-1cc3af6863c5/FR_FAST_Plex_ActionHits_logo_dark.png" width="100" height="50">|~~SonyOneHitsAction.fr~~|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1181/canal-ouah/CHN43FB/CHN43FB_1181_20251013-LnQO?=.png" width="100" height="50">|Mieux.fr|fr||
 |<img src="https://iptv-epg.org/images/EkPtbBBoe5k0jOjKUvJhyZ1jR_spWKiPvLgVFC3wqXNgNrtKj4dWG2xw2mHqXSzFds4pXKwT6YKG8LYHtxFRarFgYRXggV6MU114ONIoc86MDc4" width="100" height="50">|~~Ligue1+2.fr~~|fr||
 |<img src="https://iptv-epg.org/images/rFQKdhwJUdLGqmSqxh2i6nx89UnwWAAuPaaFNHIUphQcJw5aQljUXuILONHC9JbWVxGcUHSgd-wZqFw1xUyKA2_OGzWuDEYPr_ePOEU7VsnUaw" width="100" height="50">|MezzoLive.fr|fr||
@@ -1108,7 +1108,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://www.programme-tv.net/imgre/fit/~2~channel~367eff2d23ab1357.png/480x480/quality/100/franceinfo.png" width="100" height="50">|FranceInfo.fr|fr||
 |<img src="https://iptv-epg.org/images/rPe86DE5HBUDyXJBnxh_BHK6MwlmvZRjPwdHUucnKT1N0EACA4VwgtOk6GoTxBrByg3zK86OIDSZR2rgIuK8R--47LCRpodxJYIhDTFEX00DSHOXQA" width="100" height="50">|FranceTVDocs.fr|fr||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1092/canal-ouah/CHN43FB/CHN43FB_1092_20260126-de3E?=.png" width="100" height="50">|FranceTVSeries.fr|fr||
-|<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC800001X0_20260310T031725SQUARE.png" width="100" height="50">|FrequenceNovelas.fr|fr||
+|<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC800001X0_20260310T031725SQUARE.png" width="100" height="50">|~~FrequenceNovelas.fr~~|fr||
 |<img src="" width="100" height="50">|FuelTV.fr|fr||
 |<img src="https://iptv-epg.org/images/yq0YwYqgrKFMUrwkf5LJdNAnG7rdenVFDjf-Lw108vAyqWGevwd7PcF8QAXaZl94SPeaIbOl3tSqohlMAj55xwZJ01K9923yE7gNKvpaRjg" width="100" height="50">|Gabon24.fr|fr||
 |<img src="https://iptv-epg.org/images/3BChNfuhYjno56v3OaQVZ3u6cnCpkrKEaw-k1m7lDYl2ZRqp6YgVNY2ZFN5GBicenW1jyAqO_eq4FsUqFu5SD1mjH76lTE_hDE7qPgSN55bXAqzf" width="100" height="50">|GameOne+1.fr|fr||
