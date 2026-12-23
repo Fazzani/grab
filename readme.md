@@ -4,7 +4,7 @@
 [![grab](https://github.com/Fazzani/grab/actions/workflows/grab.yml/badge.svg)](https://github.com/Fazzani/grab/actions/workflows/grab.yml)
 
 ![Channel count](https://img.shields.io/static/v1?style=for-the-badge&label=channel%20count&message=1360&color=9cf&cacheSeconds=3600)
-![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=63.01%&color=yellow&cacheSeconds=3600)
+![Completeness](https://img.shields.io/static/v1?style=for-the-badge&label=Completeness&message=63.16%&color=yellow&cacheSeconds=3600)
 
 ## Available epg
 
@@ -263,7 +263,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://media.umbraco.io/trace-backoffice/chbdvrsx/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-teranga_senegal-mail-gambia_1200x800_v1.jpg" width="100" height="50">|TraceTeranga.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180404/canal-ouah/CHN43FB/ONETV_TOGO_myCANAL_640x480?=.png" width="100" height="50">|OneTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180207/canal-ouah/CHN43FN/BENINTV_640x480-2k7s?=.png" width="100" height="50">|ORTB.af|af||
-|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180976/canal-ouah/CHN43FB/SOSDOCTEURTV_myCANAL_640x480?=.png" width="100" height="50">|~~SosDocteurTV.af~~|af||
+|<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180976/canal-ouah/CHN43FB/SOSDOCTEURTV_myCANAL_640x480?=.png" width="100" height="50">|SosDocteurTV.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180959/canal-ouah/CHN43FB/NATHAN_myCANAL_640x480?=.png" width="100" height="50">|NathanPlus.af|af||
 |<img src="https://media.umbraco.io/trace-backoffice/k1kj3mr4/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-urban-africa-franco_1200x800_v1.jpg" width="100" height="50">|TraceUrbanAfrique.af|af||
 |<img src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180311/canal-ouah/CHN43FB/PASSIONBOLLYWOOD_640x480-Copie-EFiz?=.png" width="100" height="50">|PASSIONBOLLYWOOD.af|af||
@@ -615,7 +615,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="" width="100" height="50">|TV5MondeEtatsUnis.fr|fr||
 |<img src="https://focus.telerama.fr/500x500/0000/00/01/clear-232.png" width="100" height="50">|TV5MondeEurope.fr|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQblq2bYzk22pzh2Eb652NvyfwpDfXQp0k6b9YYytZSQyGbDXTSSxuHeQuNn9E&amp;s" width="100" height="50">|TV5MondeInfo.fr|fr||
-|<img src="" width="100" height="50">|~~TV5MondeMaghrebOrient.fr~~|fr||
+|<img src="" width="100" height="50">|TV5MondeMaghrebOrient.fr|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIp5gn02MpoZFNnXjMbIY8RwgAw56wNab_U0Ci0T7uh0oD8kfMUkRQdo443WU&amp;s" width="100" height="50">|TV5MondePacifique.fr|fr||
 |<img src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800004EP_20251013T054046SQUARE.png" width="100" height="50">|~~TV5MondeVoyage.fr~~|fr||
 |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5bBhY8llmKCpPQJDCta8lgkZdSxsWvEZA3V5qqLi8H1XqH0paQ6dVLfwgSjo&amp;s" width="100" height="50">|TV5Style.fr|fr||
@@ -707,7 +707,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300RMCTALKSPORTmono.png" width="100" height="50">|RMCTalkSport.fr|fr||
 |<img src="https://iptv-epg.org/images/IDQJzEpCqDf1DUWdWf1-bl_y4XCQme9eyrekzBNvEXb2HncDq3ytOYx-9epFqSdM-e-y8G6KAvyozqoi2vGfIceHVUfoKtD0Hj7R0OrBkg" width="100" height="50">|RMCWOW.fr|fr||
 |<img src="https://iptv-epg.org/images/xZKM2wQV16tXqs9IZ-NdA1kZ4VubBie9dph3rFk95mjBEUHr5iCAYyG0RJyDQX9k9k6EtxUUnNAraKs6KxJl-4uO00-4vQc29Ns03w" width="100" height="50">|RTB.fr|fr||
-|<img src="https://iptv-epg.org/images/nBERlQZdSoLmH6IqycH_2eMI1J5stdwSUz86IThGXCrfcshPa3pRb_gmKIBD-I5ax9IAXm0kiEiTY-7GjZMufbdGXGUKYFYUI2TW9N9m_v1I" width="100" height="50">|RTFRANCE.fr|fr||
+|<img src="https://iptv-epg.org/images/nBERlQZdSoLmH6IqycH_2eMI1J5stdwSUz86IThGXCrfcshPa3pRb_gmKIBD-I5ax9IAXm0kiEiTY-7GjZMufbdGXGUKYFYUI2TW9N9m_v1I" width="100" height="50">|~~RTFRANCE.fr~~|fr||
 |<img src="https://iptv-epg.org/images/5YnXKaqFuveBquznipNePoLAK17cV49nvZJxK2YyYLEQjnCDIzmAHApMwSqwVtF9OuqCaChiSRrl2yKoNGZ1slREb5UTNuNUjOcaaQ" width="100" height="50">|~~RTG.fr~~|fr||
 |<img src="https://iptv-epg.org/images/sB7ENoE-ok6FbrUYfso9xQQDO9d7AkUKBWb2anSK5hBxkTNwVqjV-bDcxQb8q6xf1HPj3KIXa-7gz5G2_Zk96h4KxKlxuqpCFfHkKJc" width="100" height="50">|~~RTI1.fr~~|fr||
 |<img src="https://iptv-epg.org/images/_MEHq1caJB6Zhov_PNpn7Awa4u3N7YINJcApjCo7rz3tR332nFIZwFVUvNDgabBPuIGrR9gkxlKWGfvWV2tJZakCQtVi9SGv1d5o3yk" width="100" height="50">|~~RTL2.fr~~|fr||
@@ -1288,7 +1288,7 @@ Set the repository Actions variable `OPEN_EPG_ENABLED` to `true` to include the 
 |<img src="https://iptv-epg.org/images/y7wHbMsljz2nTsqePsThJRyMCl28aMNZR-VXeSgpn0VtRAdUNCoypq1qFCMzLw1VETAldbt3aT8_37mAqyRvONnZdjo_jbQ86okZl12gs94" width="100" height="50">|France2.fr|fr||
 |<img src="https://iptv-epg.org/images/I0WhB8umEJgVtUWCveOAqS1m1yFg4DKwALVB09aGlVZWrRnKnMG9cQ-uyQNqHmBJ_er71-ox1EVojLrw6DHUqz_SgfTN5w0la6IPTWzcyg" width="100" height="50">|ETBSat.fr|fr||
 |<img src="https://iptv-epg.org/images/qRGDsc9owoNo11-3vgU4xhgZMff_0VbhkDFaA_cWhOcBrL_WxN-vDdysz07eIlr9AiQAYZS8JYQtyB_YBKEKaTw0YrmNR7DWPp9wlGZqEJh_" width="100" height="50">|France24.fr|fr||
-|<img src="https://iptv-epg.org/images/vSjp_Y4B8kFqAzfHQY5jagMrrnx8bkx4XyZK8rn6Lga-GHsUbEJXnSoXBrG-m8wJ-QEA-xvxq84ixWQ_PIt1MmfWRZ5d1HEbjR4uHqDgQTOQlr6O_kV5" width="100" height="50">|~~France24Arabic.fr~~|fr||
+|<img src="https://iptv-epg.org/images/vSjp_Y4B8kFqAzfHQY5jagMrrnx8bkx4XyZK8rn6Lga-GHsUbEJXnSoXBrG-m8wJ-QEA-xvxq84ixWQ_PIt1MmfWRZ5d1HEbjR4uHqDgQTOQlr6O_kV5" width="100" height="50">|France24Arabic.fr|fr||
 |<img src="https://iptv-epg.org/images/EHaT5lcKo7W7MZeeyBZ3wnhM46GIEfh2ImV7udi1Vkv7Hnt4hv6oW4xSi7HqlwxScRxLlfZIkCAymnGsm8zD6igAaGvAhTjVZXLLfOUKWW2fblW8ktMHhA" width="100" height="50">|~~France24English.fr~~|fr||
 |<img src="https://iptv-epg.org/images/k7dusfgSECQUoITIRTpwHHrCHjZNIv4nhGd1ziS5Mw9IQ13lFmxUvyNbfMhG2LbGGyiS8haGzAp7KmOuR1qeBXP3j7JtFaWN3q6hv4cXmqwNZGjlfeo" width="100" height="50">|~~France3-Alpes.fr~~|fr||
 |<img src="https://iptv-epg.org/images/TTy0EUq6ZgAj9EkBC2o1flHsAiFFwt3c1uJbSThuax_D4IlwSxjWJ1hA098lq5kO1CeyNGp9QsGplquzpc8oZbuX9gIe93BvQcCHK4ak3BQG2MQhuJv7Hmg" width="100" height="50">|~~France3-Lorraine.fr~~|fr||
